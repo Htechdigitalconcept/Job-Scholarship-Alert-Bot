@@ -1,35 +1,37 @@
 [
   {
-    "item_id": "387cf6598c75b753",
+    "item_id": "28d5aac43f1e05b2",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Alliance Biotech Solutions LLC: CSV Engineer - LabWare Upgrade",
-    "link": "https://himalayas.app/companies/alliance-biotech-solutions-llc/jobs/csv-engineer-labware-upgrade?utm_source=api",
-    "summary": "Alliance Biotech Solutions (ABS) is seeking an experienced Senior Computer System Validation (CSV) Engineer with direct LabWare LIMS experience to support a high-priority, global Laboratory Information Management System (LIMS) upgrade for\u2026",
+    "title": "Veeva Systems: Account Partner - Commercial",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-commercial-5073875312?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:14:36 +0000",
-    "published_iso": "2026-12-08T05:14:36+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:37 +0000",
+    "published_iso": "2026-12-08T17:04:37+00:00",
     "badges": [],
     "deadline": ""
   },
   {
-    "item_id": "19ac64b3aeca24e6",
+    "item_id": "2a12eb9c498956d9",
     "category": "scholarships",
     "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Opportunities For Africans",
-    "title": "The University of Nottingham Developing Solutions Master\u2019s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
-    "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
-    "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master\u2019s Scholarships. Developing Solutions is our flagship master\u2019s scholarship, founded in 2001, for\u2026 The post\u2026",
+    "source_name": "Opportunities Corners",
+    "title": "International Dialogue on Peace and Leadership 2027 Switzerland (Fully Funded)",
+    "link": "https://opportunitiescorners.com/international-dialogue-on-peace-and-leadership-2027-switzerland/",
+    "summary": "Applications are now open for the Fully Funded International Dialogue on Peace and Leadership Switzerland 2027, an international gathering bringing together emerging leaders, diplomats, policymakers, peace advocates, and young changemakers\u2026",
     "matched_keywords": [
-      "scholarship"
+      "fully funded"
     ],
-    "published": "Mon, 07 Dec 2026 21:49:09 +0000",
-    "published_iso": "2026-12-07T21:49:09+00:00",
-    "badges": [],
-    "deadline": "14 April 2027"
+    "published": "Tue, 08 Dec 2026 09:15:08 +0000",
+    "published_iso": "2026-12-08T09:15:08+00:00",
+    "badges": [
+      "\ud83d\udcb0 Fully Funded"
+    ],
+    "deadline": ""
   },
   {
     "item_id": "300da1abf47728fc",
@@ -50,18 +52,378 @@
     "deadline": ""
   },
   {
-    "item_id": "a658f5f9defdd893",
+    "item_id": "2d8d23b82268419e",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Motorola Solutions: Product Marketing Manager",
-    "link": "https://himalayas.app/companies/motorola-solutions/jobs/product-marketing-manager?utm_source=api",
-    "summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people.",
+    "title": "Veeva Systems: Business Consultant - Patient Analytics",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/business-consultant-patient-analytics?utm_source=api",
+    "summary": "Veeva is building the industry cloud for Life Sciences through software, data, AI, and business consulting working together.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:14:05 +0000",
-    "published_iso": "2026-12-08T05:14:05+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:37 +0000",
+    "published_iso": "2026-12-08T17:04:37+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "6c15111ad7a98528",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Opportunity Desk",
+    "title": "UNDP Seoul Policy Centre Internship \u2013 Applied Innovation and Technologies Unit",
+    "link": "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/",
+    "summary": "Deadline: December 31, 2026 Applications are open for the UNDP Seoul Policy Centre Internship \u2013 Applied Innovation and Technologies Unit. USPC offers a small group of outstanding final-year undergraduate, graduate students, and recent grad\u2026",
+    "matched_keywords": [
+      "undergraduate"
+    ],
+    "published": "Tue, 08 Dec 2026 08:17:44 +0000",
+    "published_iso": "2026-12-08T08:17:44+00:00",
+    "badges": [
+      "\ud83d\udfe2 Entry / Intern"
+    ],
+    "deadline": "December 31, 2026"
+  },
+  {
+    "item_id": "5e2757c6ad0eb84f",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "Director, Site Reliability Engineering",
+    "link": "https://cryptojobslist.com/jobs/director-site-reliability-engineering-remote-at-stellar-development-foundation",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Director Jobs \u2022 Cryptocurrency SRE Jobs \u2022 Web3 Kubernetes Jobs \u2022 Cryptocurrency DevOps Jobs \u2022 Web3 Engineering Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Web3 Jobs Interested in working on cutting-edge blockchain\u2026",
+    "matched_keywords": [
+      "web3",
+      "blockchain"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "bd2c1734e6dde031",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Account\u00a0Partner - Data Cloud",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-data-cloud?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "5af63aaafb690ec7",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Scholars4Dev",
+    "title": "Africa Scholarship Programme at Wageningen University",
+    "link": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university/",
+    "summary": "2027-28 Africa Scholarship Programme awards are open to African students with a first-class Bachelor's degree. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherlands. Complete Master's ap\u2026",
+    "matched_keywords": [
+      "scholarship",
+      "africa"
+    ],
+    "published": "Tue, 08 Dec 2026 07:50:09 +0000",
+    "published_iso": "2026-12-08T07:50:09+00:00",
+    "badges": [
+      "\ud83d\udcb0 Fully Funded"
+    ],
+    "deadline": ""
+  },
+  {
+    "item_id": "e544e45b3ed03f60",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "Senior Software Engineer",
+    "link": "https://cryptojobslist.com/jobs/senior-software-engineer-remote-canada-at-shakepay-1",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Developer Jobs \u2022 Cryptocurrency Non Tech Jobs \u2022 Cryptocurrency Typescript Jobs \u2022 Cryptocurrency React Jobs \u2022 Web3 Senior Jobs \u2022 Cryptocurrency React N\u2026",
+    "matched_keywords": [
+      "web3",
+      "software engineer",
+      "typescript",
+      "developer"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "283bb6d77517f941",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Business Consultant - R&D",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/business-consultant-r-d-609163973?utm_source=api",
+    "summary": "Veeva is building the industry cloud for Life Sciences through software, data, AI, and business consulting working together.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "9e84155707d5908c",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Scholars4Dev",
+    "title": "Anne van den Ban Fund Scholarships at Wageningen University",
+    "link": "https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university/",
+    "summary": "2027-28 Anne van den Ban Fund scholarships are open to students from low- and lower-middle-income countries, mostly in Africa and Asia. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherla\u2026",
+    "matched_keywords": [
+      "africa"
+    ],
+    "published": "Tue, 08 Dec 2026 07:50:04 +0000",
+    "published_iso": "2026-12-08T07:50:04+00:00",
+    "badges": [
+      "\ud83d\udcb0 Fully Funded"
+    ],
+    "deadline": ""
+  },
+  {
+    "item_id": "eb726b22269b90b2",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "Copywriter - Kraken Pro",
+    "link": "https://cryptojobslist.com/jobs/copywriter-kraken-pro-united-states-at-kraken",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Copywriter Jobs \u2022 Blockchain Cryptography Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, Ninja\u2026",
+    "matched_keywords": [
+      "web3",
+      "blockchain"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "a91b3edbfe79f72f",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Account Partner - Marketing Analytics",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-marketing-analytics?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "55cd949de7f7b3ad",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Opportunity Desk",
+    "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+    "link": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+    "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia \u201cLisa\u201d Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winnin\u2026",
+    "matched_keywords": [
+      "fellowship"
+    ],
+    "published": "Tue, 08 Dec 2026 07:36:52 +0000",
+    "published_iso": "2026-12-08T07:36:52+00:00",
+    "badges": [],
+    "deadline": "January 11, 2027"
+  },
+  {
+    "item_id": "4bf8a50e4f1b7beb",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "Content Lead - Kraken Pro",
+    "link": "https://cryptojobslist.com/jobs/content-lead-kraken-pro-european-union-ireland-portugal-union-at-kraken",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Copywriter Jobs \u2022 Blockchain Content Marketing Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Bre\u2026",
+    "matched_keywords": [
+      "web3",
+      "blockchain"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "7eb3139cb166e49f",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Business Consultant - Global Analytics",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/business-consultant-global-analytics?utm_source=api",
+    "summary": "Veeva is building the industry cloud for Life Sciences through software, data, AI, and business consulting working together.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "11cd2a291c71b497",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Opportunities Corners",
+    "title": "Islamic Development Bank IsDB Scholarship 2027 (Fully Funded)",
+    "link": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
+    "summary": "The applications are now open for the Islamic Development Bank (IsDB) Scholarship 2027. It is fully funded and one of the largest scholarship programs to pursue a Bachelor\u2019s, Master\u2019s, PhD, or Postdoc at IsDB Partner Universities. The IsDB\u2026",
+    "matched_keywords": [
+      "fully funded",
+      "scholarship"
+    ],
+    "published": "Tue, 08 Dec 2026 07:29:52 +0000",
+    "published_iso": "2026-12-08T07:29:52+00:00",
+    "badges": [
+      "\ud83d\udcb0 Fully Funded"
+    ],
+    "deadline": ""
+  },
+  {
+    "item_id": "c09992d2e80ed6b3",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "Compliance Associate",
+    "link": "https://cryptojobslist.com/jobs/compliance-associate-new-york-usa-at-rain",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Compliance Jobs \u2022 Blockchain Aml Jobs \u2022 Web3 KYC Jobs \u2022 Blockchain Analyst Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs About the Company Rain makes the next generation of payments\u2026",
+    "matched_keywords": [
+      "web3",
+      "blockchain",
+      "analyst"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "fe21ccc0eff77c45",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Business Consultant - Global Medical Business Consulting",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/business-consultant-global-medical-business-consulting-3994028138?utm_source=api",
+    "summary": "Veeva is building the industry cloud for Life Sciences through software, data, AI, and business consulting working together.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "3255db7eba1b9d8d",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Opportunity Desk",
+    "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+    "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+    "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham\u2019s flagship master\u2019s scholarship, founded in 2001, for stud\u2026",
+    "matched_keywords": [
+      "scholarship",
+      "masters"
+    ],
+    "published": "Tue, 08 Dec 2026 07:05:30 +0000",
+    "published_iso": "2026-12-08T07:05:30+00:00",
+    "badges": [],
+    "deadline": "April 14, 2027"
+  },
+  {
+    "item_id": "c9f6ba6d43fc2770",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "TEE Specialist",
+    "link": "https://cryptojobslist.com/jobs/tee-specialist-ritual-remote",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Rust Jobs \u2022 Cryptocurrency Security Jobs \u2022 Cryptocurrency Operations Jobs \u2022 Blockchain EVM Jobs \u2022 Cryptocurrency Startup Jobs \u2022 Blockchain Cryptography Jobs \u2022 Blockchain Open Sourc\u2026",
+    "matched_keywords": [
+      "rust",
+      "web3",
+      "blockchain"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "782255aeaef62f86",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Associate Field Marketing Manager / Manager",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/associate-field-marketing-manager-manager-2982082793?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "19ac64b3aeca24e6",
+    "category": "scholarships",
+    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
+    "source_name": "Opportunities For Africans",
+    "title": "The University of Nottingham Developing Solutions Master\u2019s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+    "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
+    "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master\u2019s Scholarships. Developing Solutions is our flagship master\u2019s scholarship, founded in 2001, for\u2026 The post\u2026",
+    "matched_keywords": [
+      "scholarship"
+    ],
+    "published": "Mon, 07 Dec 2026 21:49:09 +0000",
+    "published_iso": "2026-12-07T21:49:09+00:00",
+    "badges": [],
+    "deadline": "14 April 2027"
+  },
+  {
+    "item_id": "426c48198cb5734f",
+    "category": "web3_jobs",
+    "category_label": "\u26d3\ufe0f Web3 Remote Job",
+    "source_name": "CryptoJobsList",
+    "title": "Validator Engineer",
+    "link": "https://cryptojobslist.com/jobs/validator-engineer-remote-at-ritual",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Developer Jobs \u2022 Web3 Rust Jobs \u2022 Web3 Security Jobs \u2022 Web3 Operations Jobs \u2022 Web3 EVM Jobs \u2022 Blockchain Discord Jobs \u2022 Cryptocurrency Startup Jobs \u2022 Web3 Open Source Jobs \u2022\u2026",
+    "matched_keywords": [
+      "rust",
+      "web3",
+      "blockchain",
+      "developer"
+    ],
+    "published": "",
+    "published_iso": "",
+    "badges": [],
+    "deadline": ""
+  },
+  {
+    "item_id": "50e41dc80e461406",
+    "category": "jobs",
+    "category_label": "\ud83d\udcbc Job Alert",
+    "source_name": "Himalayas Remote Jobs",
+    "title": "Veeva Systems: Commercial Services CRM Manager",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/commercial-services-crm-manager?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
+    "matched_keywords": [
+      "remote"
+    ],
+    "published": "Tue, 08 Dec 2026 17:04:36 +0000",
+    "published_iso": "2026-12-08T17:04:36+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -88,7 +450,7 @@
     "source_name": "CryptoJobsList",
     "title": "Public Policy & Government Relations",
     "link": "https://cryptojobslist.com/jobs/public-policy-government-relations-united-states-at-tempo",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Policy Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs Tempo is a layer-1 blockchain purpose-built for stablecoins and real-world payments\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Policy Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs Tempo is a layer-1 blockchain purpose-built for stablecoins and real-world payments, born from Stripe\u2019s experience in\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -99,18 +461,18 @@
     "deadline": ""
   },
   {
-    "item_id": "39d0f3d9d87066f4",
+    "item_id": "f09a9ba8ae254564",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Hexaware Technologies Limited: Technical Scrum Master",
-    "link": "https://himalayas.app/companies/hexaware-technologies-limited/jobs/technical-scrum-master?utm_source=api",
-    "summary": "We are looking for a Technical Scrum Master to join our growing team and help drive impactful business outcomes through collaboration, analysis, and innovation.",
+    "title": "Veeva Systems: Business Consultant - Medical Content",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/business-consultant-medical-content-9291162521?utm_source=api",
+    "summary": "Veeva is building the industry cloud for Life Sciences through software, data, AI, and business consulting working together.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:36 +0000",
-    "published_iso": "2026-12-08T05:12:36+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -142,7 +504,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Software Engineer, Compute Platform",
     "link": "https://cryptojobslist.com/jobs/senior-software-engineer-compute-remote-usa-at-coinbase-1",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Engineering Jobs \u2022 Web3 DevOps Jobs \u2022 Blockchain Kubernetes Jobs \u2022 Blockchain Remote USA Jobs \u2022 Web3 Senior Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs As a Senior Software E\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Engineering Jobs \u2022 Blockchain DevOps Jobs \u2022 Web3 Kubernetes Jobs \u2022 Blockchain Remote USA Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs As a Senior Software Enginee\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -154,18 +516,18 @@
     "deadline": ""
   },
   {
-    "item_id": "36b470eeb81138ac",
+    "item_id": "51c7134dca487b1b",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Walmart - Internal: Senior Manager, Business Analysis and Insights",
-    "link": "https://himalayas.app/companies/walmart-com/jobs/senior-manager-business-analysis-and-insights?utm_source=api",
-    "summary": "Position Summary... What you'll do... Provides datadriven analysis and insights to help support business strategies by evaluating ongoing analytical needs reporting databased insights in a uniform manner reporting on business strategies co\u2026",
+    "title": "HoneyCoin: Legal & Compliance Associate, Francophone Markets",
+    "link": "https://himalayas.app/companies/honeycoin/jobs/legal-compliance-associate-francophone-markets?utm_source=api",
+    "summary": "About the roleHoneycoin is hiring a mid-level Legal & Compliance Associate to own document review and regulatory work across our French-speaking markets.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:29 +0000",
-    "published_iso": "2026-12-08T05:12:29+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -194,9 +556,10 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Software Engineer, Security Platform",
     "link": "https://cryptojobslist.com/jobs/staff-software-engineer-security-remote-india-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Security Jobs \u2022 Web3 Engineering Jobs \u2022 Web3 Backend Jobs \u2022 Web3 Golang Jobs \u2022 Web3 Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Web3 Stablecoin Jobs Coinbase stores a large amount\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Security Jobs \u2022 Web3 Engineering Jobs \u2022 Blockchain Backend Jobs \u2022 Web3 Golang Jobs \u2022 Blockchain Senior Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs Coinbase stores a large amount of\u2026",
     "matched_keywords": [
       "web3",
+      "blockchain",
       "software engineer",
       "backend"
     ],
@@ -206,19 +569,18 @@
     "deadline": ""
   },
   {
-    "item_id": "1d8f5330668bfd9b",
+    "item_id": "ce64201bf5afe97b",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Emumba: Senior Software Engineer \u2013 Networking (C/C++, DPDK/VPP)",
-    "link": "https://himalayas.app/companies/emumba/jobs/senior-software-engineer-networking-c-c-dpdk-vpp?utm_source=api",
-    "summary": "We're looking for a hands-on Senior Software Engineer \u2013 Networking (C/C++, DPDK/VPP) with strong expertise in developing networking software across the data path, control plane, and related infrastructure.",
+    "title": "RecruitPro: Spine 2D Animator for Real Money Slot Games Provider",
+    "link": "https://himalayas.app/companies/recruitpro/jobs/spine-2d-animator-for-real-money-slot-games-provider?utm_source=api",
+    "summary": "About the Employer We are a Slot Studio specializing in the full-cycle creation of high-quality real-money slot games for the world market.",
     "matched_keywords": [
-      "remote",
-      "software engineer"
+      "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:29 +0000",
-    "published_iso": "2026-12-08T05:12:29+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -245,10 +607,9 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Talent Partner",
     "link": "https://cryptojobslist.com/jobs/senior-talent-partner-remote-canada-at-shakepay",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Talent Acquisition Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs At Shakepay, we\u2019re on a mission to usher in the Bitcoin golden age. We\u2019re reimagining financial servic\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Talent Acquisition Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs At Shakepay, we\u2019re on a mission to usher in the Bitcoin golden age. We\u2019re reimagining financial services to give e\u2026",
     "matched_keywords": [
-      "web3",
-      "blockchain"
+      "web3"
     ],
     "published": "",
     "published_iso": "",
@@ -256,18 +617,18 @@
     "deadline": ""
   },
   {
-    "item_id": "3f47e0334181ee2a",
+    "item_id": "75d0ee02c5511ce2",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Walmart - Internal: (USA) Director, People",
-    "link": "https://himalayas.app/companies/walmart-com/jobs/usa-director-people?utm_source=api",
-    "summary": "Position Summary... What you'll do... Role summary: The (USA) Director, People leads the development and execution of human resources strategies aligned with business objectives, driving organizational change and workforce development.",
+    "title": "Veeva Systems: Account Partner",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-977052174?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:18 +0000",
-    "published_iso": "2026-12-08T05:12:18+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -294,7 +655,7 @@
     "source_name": "CryptoJobsList",
     "title": "Software Engineer - Growth Foundations",
     "link": "https://cryptojobslist.com/jobs/software-engineer-growth-foundations-poland-brazil-uruguay-peru-sweden-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Frontend Jobs \u2022 Cryptocurrency React Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Web3 Growth Jobs Building the Future of Open Finance Payward -\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Frontend Jobs \u2022 Cryptocurrency React Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Growth Jobs Building the Future of Open Finance Paywar\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -307,18 +668,18 @@
     "deadline": ""
   },
   {
-    "item_id": "508445acfdf67a58",
+    "item_id": "1fa96991037d2036",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Modern Campus: Implementation Consultant",
-    "link": "https://himalayas.app/companies/modern-campus/jobs/implementation-consultant?utm_source=api",
-    "summary": "About Modern Campus Modern Campus empowers institutions to move with confidence across the modern learner journey.",
+    "title": "Veeva Systems: Business Systems Analyst - IT Finance",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/business-systems-analyst-it-finance?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:18 +0000",
-    "published_iso": "2026-12-08T05:12:18+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -345,7 +706,7 @@
     "source_name": "CryptoJobsList",
     "title": "North American BSA/AML Officer",
     "link": "https://cryptojobslist.com/jobs/north-american-bsa-aml-officer-united-states-hybrid-united-states-at-moonpay",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Compliance Jobs \u2022 Blockchain Aml Jobs \u2022 Web3 KYC Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Web3 Jobs About MoonPay MoonPay is for builders with something to prove. This isn't a \"w\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Compliance Jobs \u2022 Blockchain Aml Jobs \u2022 Cryptocurrency KYC Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Web3 Web3 Jobs About MoonPay MoonPay is for builders with something to prove. This\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -356,21 +717,19 @@
     "deadline": ""
   },
   {
-    "item_id": "854094aab5396ef1",
+    "item_id": "4ba68d57a05d4719",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Grupo Financiero Inbursa: Agente digital de seguros",
-    "link": "https://himalayas.app/companies/grupo-financiero-inbursa/jobs/agente-digital-de-seguros?utm_source=api",
-    "summary": "Te invitamos a desarrollar una carrera como AGENTE DE SEGUROS.",
+    "title": "Veeva Systems: Account Partner Quality - Biotech",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-quality-biotech?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:18 +0000",
-    "published_iso": "2026-12-08T05:12:18+00:00",
-    "badges": [
-      "\ud83d\udfe2 Entry / Intern"
-    ],
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -398,7 +757,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Manager, Digital Securities & Market Structure Policy",
     "link": "https://cryptojobslist.com/jobs/senior-manager-digital-securities-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Policy Jobs \u2022 Web3 Senior Jobs \u2022 Web3 Legal Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs As the Senior Manager, Digital Securities & Market Str\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Policy Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Legal Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs As the Senior Manager, Digital Securitie\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -409,18 +768,18 @@
     "deadline": ""
   },
   {
-    "item_id": "e055c1a733032d09",
+    "item_id": "81f58fb147376763",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Wipfli: Senior Consultant, Healthcare - Facility and Capital Planning",
-    "link": "https://himalayas.app/companies/wipfli/jobs/senior-consultant-healthcare-facility-and-capital-planning?utm_source=api",
-    "summary": "Overview At Wipfli, people count. At Wipfli, our people are core to everything we do\u2014the catalyst behind our ability to create exceptional impact and extraordinary results.",
+    "title": "Veeva Systems: Account Partner - CRO",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-cro-7887728450?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:12:06 +0000",
-    "published_iso": "2026-12-08T05:12:06+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:35 +0000",
+    "published_iso": "2026-12-08T17:04:35+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -450,7 +809,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Software Engineer (Java)",
     "link": "https://cryptojobslist.com/jobs/senior-software-engineer-java-new-york-united-states-at-arq",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Backend Jobs \u2022 Blockchain Java Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs About ARQ ARQ is one of the fastest-growing fintechs in th\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Web3 Backend Jobs \u2022 Blockchain Java Jobs \u2022 Blockchain Full Time Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs About ARQ ARQ is one of the fastest-growing fintechs i\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -463,18 +822,18 @@
     "deadline": ""
   },
   {
-    "item_id": "06d5c2b576a7b2f2",
+    "item_id": "8b480385ca63d4cd",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Mercor: Audio Engineer - Fully Remote | Upto $15/hr",
-    "link": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-upto-15-hr-6652492898?utm_source=api",
-    "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+    "title": "Veeva Systems: Associate Manager - Field Marketing",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/associate-manager-field-marketing?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:11:58 +0000",
-    "published_iso": "2026-12-08T05:11:58+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:34 +0000",
+    "published_iso": "2026-12-08T17:04:34+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -504,7 +863,7 @@
     "source_name": "CryptoJobsList",
     "title": "Risk Analyst \u2014 DeFi Hedge Fund",
     "link": "https://cryptojobslist.com/jobs/risk-analyst-defi-hedge-fund-remote-at-altitude-dp-2",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Risk Jobs \u2022 Blockchain Analyst Jobs \u2022 Web3 DeFi Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs We are hiring a risk analyst for our DeFi hedge fund: someone who knows both DeFi and traditiona\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Risk Jobs \u2022 Blockchain Analyst Jobs \u2022 Web3 DeFi Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs We are hiring a risk analyst for our DeFi hedge fund: someone who knows both DeFi and traditional fi\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -517,19 +876,18 @@
     "deadline": ""
   },
   {
-    "item_id": "6b904f86fd61c3f5",
+    "item_id": "4f84888781cce09f",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "SPIRIT/21: SAP Public Cloud Consultant (w/m/d) - intern",
-    "link": "https://himalayas.app/companies/spirit-21/jobs/sap-public-cloud-consultant-w-m-d-intern?utm_source=api",
-    "summary": "deine aufgaben \u2022 Du ber\u00e4tst unsere Kunden bei der Implementierung von SAP Cloud ERP (S/4HANA Public Cloud) \u2013 von der Analyse bis zur kontinuierlichen Optimierung \u2022 Du \u00fcbernimmst eigenverantwortlich Arbeitspakete und treibst deren Umsetzung\u2026",
+    "title": "Veeva Systems: Associate Quality Engineer",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/associate-quality-engineer?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
-      "remote",
-      "intern"
+      "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:11:40 +0000",
-    "published_iso": "2026-12-08T05:11:40+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:34 +0000",
+    "published_iso": "2026-12-08T17:04:34+00:00",
     "badges": [
       "\ud83d\udfe2 Entry / Intern"
     ],
@@ -560,7 +918,7 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Applied Scientist, Property Analytics",
     "link": "https://cryptojobslist.com/jobs/staff-applied-scientist-property-remote-at-figure-lending",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Machine Learning Jobs \u2022 Blockchain Data Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs About Figure We\u2019re Figure (Nasdaq: FIGR), and we\u2019re building the future of capital markets\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Machine Learning Jobs \u2022 Web3 Data Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Cryptocurrency Web3 Jobs About Figure We\u2019re Figure (Nasdaq: FIGR), and we\u2019re building the future of capital markets with b\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -571,18 +929,18 @@
     "deadline": ""
   },
   {
-    "item_id": "42e313c6a960ebe5",
+    "item_id": "0edea0af535195f2",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Hexaware Technologies Limited: Cloud Engineering Lead - .Net/Azure",
-    "link": "https://himalayas.app/companies/hexaware-technologies-limited/jobs/cloud-engineering-lead-net-azure?utm_source=api",
-    "summary": "We are looking for a Cloud Engineer Lead to join our team.",
+    "title": "Veeva Systems: Account Partner - R&D",
+    "link": "https://himalayas.app/companies/veeva-systems/jobs/account-partner-r-d?utm_source=api",
+    "summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:11:40 +0000",
-    "published_iso": "2026-12-08T05:11:40+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:34 +0000",
+    "published_iso": "2026-12-08T17:04:34+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -612,7 +970,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Data Scientist, Platform",
     "link": "https://cryptojobslist.com/jobs/senior-data-scientist-platform-remote-usa-at-coinbase-1",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Data Jobs \u2022 Blockchain Machine Learning Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Blockchain Web3 Jobs Data Science is an integral component of Coinbase\u2019s produc\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Data Jobs \u2022 Cryptocurrency Machine Learning Jobs \u2022 Web3 Senior Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Web3 Jobs Data Science is an integral component of Coinbase\u2019s product and decision makin\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -623,18 +981,18 @@
     "deadline": ""
   },
   {
-    "item_id": "7a59a9c35768b505",
+    "item_id": "9ca8c09cf9817815",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Himalayas Remote Jobs",
-    "title": "Compass Group: REMOTE SENIOR SOURCING / PROCUREMENT ANALYST (Magnolia, TX, US, 77354-3860)",
-    "link": "https://himalayas.app/companies/compass-group-be/jobs/remote-senior-sourcing-procurement-analyst-magnolia-tx-us-77354-3860?utm_source=api",
-    "summary": "Position Title: SENIOR SOURCING / PROCUREMENT ANALYST Salary: $80,000 - $90,000 Pay Grade: 14 Other Forms of Compensation: BONUS ESFM is the corporate facilities management (FM) division of Compass Group USA, a Gold-level Corporate Sustain\u2026",
+    "title": "Coralogix: Enterprise Account Executive",
+    "link": "https://himalayas.app/companies/coralogix/jobs/enterprise-account-executive?utm_source=api",
+    "summary": "Description About The Position Coralogix is a modern, full-stack observability platform transforming how businesses process and understand their data.",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:11:26 +0000",
-    "published_iso": "2026-12-08T05:11:26+00:00",
+    "published": "Tue, 08 Dec 2026 17:04:34 +0000",
+    "published_iso": "2026-12-08T17:04:34+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -664,7 +1022,7 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Software Engineer, Compute Platform (Routing)",
     "link": "https://cryptojobslist.com/jobs/staff-software-engineer-compute-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Engineering Jobs \u2022 Web3 Infrastructure Jobs \u2022 Cryptocurrency DevOps Jobs \u2022 Cryptocurrency Kubernetes Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Stablecoin Jobs As a S\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Blockchain Infrastructure Jobs \u2022 Web3 DevOps Jobs \u2022 Web3 Kubernetes Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs As a Staff\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -676,21 +1034,19 @@
     "deadline": ""
   },
   {
-    "item_id": "5d66724e91296a3d",
+    "item_id": "771e6a3f3fa52227",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "Piedmont Healthcare: Physician Recruitment Coordinator",
-    "link": "https://himalayas.app/companies/piedmont-healthcare/jobs/physician-recruitment-coordinator?utm_source=api",
-    "summary": "Overview When you join Piedmont, you\u2019re not just changing your work environment.",
+    "source_name": "We Work Remotely",
+    "title": "M3USA: Director of Business Development (Remote)",
+    "link": "https://weworkremotely.com/remote-jobs/m3usa-director-of-business-development-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Raleigh, NC, United States Company Description M3 Wake Research, an M3USA Company, is an integrated network of premier investigational sites meeting the clinical research needs of global biopharmaceutical, biotechnology, medi\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:11:24 +0000",
-    "published_iso": "2026-12-08T05:11:24+00:00",
-    "badges": [
-      "\ud83d\udfe2 Entry / Intern"
-    ],
+    "published": "Tue, 08 Dec 2026 16:40:29 +0000",
+    "published_iso": "2026-12-08T16:40:29+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -720,7 +1076,7 @@
     "source_name": "CryptoJobsList",
     "title": "Threat Intelligence Platform Engineer",
     "link": "https://cryptojobslist.com/jobs/threat-intelligence-platform-engineer-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Security Jobs \u2022 Cryptocurrency Backend Jobs \u2022 Blockchain Python Jobs \u2022 Web3 Golang Jobs \u2022 Blockchain Remote USA Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs As a Threa\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Security Jobs \u2022 Web3 Backend Jobs \u2022 Blockchain Python Jobs \u2022 Cryptocurrency Golang Jobs \u2022 Web3 Remote USA Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Stablecoin Jobs As a Threat Intelligence\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -733,20 +1089,20 @@
     "deadline": ""
   },
   {
-    "item_id": "b959082d48b7e7cc",
+    "item_id": "b5f145225f0635d6",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "Teleperformance: Property & Casualty Licensed Insurance Representative -- Remote",
-    "link": "https://himalayas.app/companies/teleperformanceusa/jobs/property-casualty-licensed-insurance-representative-remote-3848014194?utm_source=api",
-    "summary": "Overview As a Licensed Insurance Specialist, you will serve as a primary point of contact for our clients, managing inbound and outbound communications with professional excellence.",
+    "source_name": "We Work Remotely",
+    "title": "AECOM: Project Manager \u2013Transmission & Distribution (Remote)",
+    "link": "https://weworkremotely.com/remote-jobs/aecom-project-manager-transmission-distribution-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "summary": "Headquarters: Houston, TX, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:07:47 +0000",
-    "published_iso": "2026-12-08T05:07:47+00:00",
+    "published": "Tue, 08 Dec 2026 16:00:10 +0000",
+    "published_iso": "2026-12-08T16:00:10+00:00",
     "badges": [
-      "\ud83d\udfe2 Entry / Intern"
+      "\ud83c\udf0d Worldwide"
     ],
     "deadline": ""
   },
@@ -773,7 +1129,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Product Manager",
     "link": "https://cryptojobslist.com/jobs/senior-product-manager-remote-india-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Product Manager Jobs \u2022 Web3 Finance Jobs \u2022 Cryptocurrency Payments Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Web3 Jobs The International team brings Coinbase's products to customers outside the\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Product Manager Jobs \u2022 Web3 Finance Jobs \u2022 Blockchain Payments Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs The International team brings Coinbase's products to customers outsi\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -785,18 +1141,18 @@
     "deadline": ""
   },
   {
-    "item_id": "74be1aa7e0b60001",
+    "item_id": "895a0bb480d9f21d",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "Rippling: Partner Manager, Private Equity",
-    "link": "https://himalayas.app/companies/rippling/jobs/partner-manager-private-equity?utm_source=api",
-    "summary": "About Rippling Rippling gives businesses one place to run HR, IT, and Finance.",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Mymoneymatters: Strategic Partnerships Lead",
+    "link": "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261",
+    "summary": "Money stress is the biggest productivity killer in the workplace - My Money Matters exists to change that. We're building an app that improves employees' finances automatically every pay day - giving them financial tools that directly impr\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:07:25 +0000",
-    "published_iso": "2026-12-08T05:07:25+00:00",
+    "published": "Tue, 08 Dec 2026 15:40:28 +0000",
+    "published_iso": "2026-12-08T15:40:28+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -825,7 +1181,7 @@
     "source_name": "CryptoJobsList",
     "title": "Telegram Channel Manager \u2013 Trading Communities",
     "link": "https://cryptojobslist.com/jobs/telegram-channel-manager-trading-remote-at-elevating-marketing",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Manager Jobs \u2022 Blockchain Trading Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs We are Elevating Marketing Ltd. We run online trading community brands for European audiences. We are looking for a creative Channel Man\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Manager Jobs \u2022 Cryptocurrency Trading Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs We are Elevating Marketing Ltd. We run online trading community brands for European audiences. We are looking for a\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -836,18 +1192,18 @@
     "deadline": ""
   },
   {
-    "item_id": "1ef42eb54b53da97",
+    "item_id": "71eb95730e2beee2",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "Mercor: Applied Mathematics Specialist - Fully Remote | Upto $90/hr",
-    "link": "https://himalayas.app/companies/mercor/jobs/applied-mathematics-specialist-fully-remote-upto-90-hr-3649131786?utm_source=api",
-    "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Constructor: Sales Development Representative, Iberia",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-development-representative-iberia-325667",
+    "summary": "About Us Constructor is the next-generation platform for search and discovery in ecommerce, built to explicitly optimize for metrics like revenue, conversion rate, and profit. Our search engine is entirely invented in-house utilizing trans\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:07:10 +0000",
-    "published_iso": "2026-12-08T05:07:10+00:00",
+    "published": "Tue, 08 Dec 2026 15:40:27 +0000",
+    "published_iso": "2026-12-08T15:40:27+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -877,7 +1233,7 @@
     "source_name": "CryptoJobsList",
     "title": "Software Engineer - Blockchain",
     "link": "https://cryptojobslist.com/jobs/software-engineer-blockchain-new-york-usa-at-rain",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Developer Jobs \u2022 Blockchain Solana Jobs \u2022 Cryptocurrency EVM Jobs \u2022 Web3 Contract Jobs \u2022 Blockchain Data Jobs \u2022 Cryptocurrency Smart Contract Jobs \u2022 Blockchain Node Js Jobs \u2022 Block\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Blockchain Developer Jobs \u2022 Blockchain Solana Jobs \u2022 Cryptocurrency EVM Jobs \u2022 Blockchain Contract Jobs \u2022 Cryptocurrency Data Jobs \u2022 Web3 Smart Contract Jobs \u2022 Blockchain No\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -891,21 +1247,19 @@
     "deadline": ""
   },
   {
-    "item_id": "02829baac58970f1",
+    "item_id": "5e40084b9186e648",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "Crowe: Senior Databricks Security Engineer and AI Automation",
-    "link": "https://himalayas.app/companies/crowe/jobs/senior-databricks-security-engineer-and-ai-automation?utm_source=api",
-    "summary": "About us Our professional firm boasts over 70 years of experience and is ranked 5th nationally and 9th globally as part of Crowe Global, a network of over 769 offices in 129 countries worldwide.",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "ScholarshipOwl: Director of Marketing",
+    "link": "https://www.arbeitnow.com/jobs/companies/scholarshipowl/remote-director-of-marketing-berlin-338149",
+    "summary": "About ScholarshipOwl ScholarshipOwl is the largest scholarship marketplace in the US, using AI to connect 14 million students who are looking for scholarships with companies that are looking for students. Our mission is to make education f\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:06:58 +0000",
-    "published_iso": "2026-12-08T05:06:58+00:00",
-    "badges": [
-      "\ud83c\udf0d Worldwide"
-    ],
+    "published": "Tue, 08 Dec 2026 15:31:26 +0000",
+    "published_iso": "2026-12-08T15:31:26+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -934,7 +1288,7 @@
     "source_name": "CryptoJobsList",
     "title": "Growth Marketing Lead",
     "link": "https://cryptojobslist.com/jobs/growth-marketing-lead-san-francisco-united-states-at-alchemy",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Marketing Jobs \u2022 Cryptocurrency Lead Level Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Growth Jobs About Alchemy Alchemy is the Web3 infrastructure and developer pl\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Marketing Jobs \u2022 Blockchain Lead Level Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Web3 Growth Jobs About Alchemy Alchemy is the Web3 infrastructure and developer platform tha\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -948,18 +1302,18 @@
     "deadline": ""
   },
   {
-    "item_id": "cfd994405de464a5",
+    "item_id": "683b53784f79512b",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "GE Vernova: Senior Technical Lead",
-    "link": "https://himalayas.app/companies/ge-vernova/jobs/senior-technical-lead?utm_source=api",
-    "summary": "Job Description Summary The Power Application Lead provides technical leadership for the configuration, integration, testing, and delivery of power system applications for utility customers.",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Trusted Shops SE (DE): Senior Product Manager Growth (f/m/d)",
+    "link": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-product-manager-growth-cologne-366098",
+    "summary": "Trusted Shops creates digital trust between people, businesses, and AI Agents. Every day, millions of consumers rely on our solutions to make confident online decisions, while businesses use our products to build trust, strengthen customer\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:06:37 +0000",
-    "published_iso": "2026-12-08T05:06:37+00:00",
+    "published": "Tue, 08 Dec 2026 15:31:24 +0000",
+    "published_iso": "2026-12-08T15:31:24+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -988,7 +1342,7 @@
     "source_name": "CryptoJobsList",
     "title": "KOL Lead, Spain & Iberia",
     "link": "https://cryptojobslist.com/jobs/kol-lead-spain-iberia-spain-brazil-united-arab-emirates-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Sales Jobs \u2022 Blockchain Marketing Jobs \u2022 Cryptocurrency Business Development Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent com\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Sales Jobs \u2022 Web3 Marketing Jobs \u2022 Cryptocurrency Business Development Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -999,18 +1353,18 @@
     "deadline": ""
   },
   {
-    "item_id": "465d8c300aaeafe8",
+    "item_id": "1c859e427e3a683f",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Himalayas Remote Jobs",
-    "title": "Talenom Spain: Asesor/a laboral",
-    "link": "https://himalayas.app/companies/talenom-spain/jobs/asesor-a-laboral?utm_source=api",
-    "summary": "En Talenom buscamos incorporar una persona a nuestro equipo de Asesor\u00eda Laboral que nos ayude a acompa\u00f1ar a una cartera de clientes con un asesoramiento cercano, s\u00f3lido y orientado a aportar valor m\u00e1s all\u00e1 de la gesti\u00f3n de n\u00f3minas.",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "mi.ro Personalvermittlung: Microsoft Principle Project Manager (m/w/d)",
+    "link": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
+    "summary": "Krisenprojekte | Microsoft-Technologien | Turnaround-Management Hier \u00fcbernehmen Sie Verantwortung f\u00fcr strategisch wichtige Microsoft-Gro\u00dfprojekte, die aus dem Takt geraten sind \u2013 und bringen sie mit Ihrer Erfahrung, F\u00fchrungskraft und klare\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 05:06:35 +0000",
-    "published_iso": "2026-12-08T05:06:35+00:00",
+    "published": "Tue, 08 Dec 2026 15:30:55 +0000",
+    "published_iso": "2026-12-08T15:30:55+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1039,7 +1393,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Product Manager, Growth",
     "link": "https://cryptojobslist.com/jobs/senior-product-manager-growth-remote-us-at-ondo-finance",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Product Manager Jobs \u2022 Blockchain Senior Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Growth Jobs About the company Hi, we're Ondo Finance. Our mission is to provide ins\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Product Manager Jobs \u2022 Blockchain Senior Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Growth Jobs About the company Hi, we're Ondo Finance. Our mission is to provide institu\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1051,21 +1405,19 @@
     "deadline": ""
   },
   {
-    "item_id": "aeb9196af8658712",
+    "item_id": "6723736c9125120a",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Arbeitnow Remote & Visa",
-    "title": "Nomios: Senior Sales Executive",
-    "link": "https://www.arbeitnow.co.uk/jobs/companies/nomios/remote-senior-sales-executive-scotland-103807",
-    "summary": "Location This role offers flexibility to work remotely, with occasional client site visits and sales events. Alternatively, you can choose a hybrid arrangement and work from our offices in Glasgow or Manchester if preferred. Why join Diona\u2026",
+    "title": "mi.ro Personalvermittlung: IT-Krisenmanager (all genders) gesucht: Bring Gro\u00dfprojekte zur\u00fcck auf Kurs!",
+    "link": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/it-krisenmanager-all-genders-gesucht-bring-grossprojekte-zuruck-auf-kurs-berlin-49022",
+    "summary": "(Senior) IT-Program Manager (all genders) \u2013 Ihre Expertise ist gefragt, wenn andere nicht mehr weiter wissen\" Willkommen im Havariemanagement f\u00fcr Softwareentwicklungs- und Integrationsprojekte. Aufgaben Als erfahrener Projekt- oder Program\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 03:31:16 +0000",
-    "published_iso": "2026-12-08T03:31:16+00:00",
-    "badges": [
-      "\ud83d\udec2 Visa Sponsored"
-    ],
+    "published": "Tue, 08 Dec 2026 15:30:55 +0000",
+    "published_iso": "2026-12-08T15:30:55+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -1091,7 +1443,7 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Software Engineer (Platform - Financial Engineering)",
     "link": "https://cryptojobslist.com/jobs/staff-software-engineer-platform-remote-usa-at-coinbase-1",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Engineering Jobs \u2022 Cryptocurrency Frontend Jobs \u2022 Blockchain Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs Staff Software Engineer, Fullstack - Finance Enginee\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Engineering Jobs \u2022 Cryptocurrency Frontend Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs Staff Software Engineer, Fullstack -\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1105,22 +1457,19 @@
     "deadline": ""
   },
   {
-    "item_id": "d19dba281cd7dbe2",
+    "item_id": "a13485230118aa8e",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "Arbeitnow Remote & Visa",
-    "title": "Wypoon: Python Software Engineer (Candidates Based in the Netherlands)",
-    "link": "https://www.arbeitnow.nl/jobs/companies/wypoon/python-software-engineer-candidates-based-in-the-netherlands-amsterdam-357450",
-    "summary": "Are you an experienced Python Software Engineer with a passion for developing high-quality, scalable back-end solutions? Join our team to work on challenging projects using cutting-edge technologies for leading companies in the Netherlands\u2026",
+    "title": "mi.ro Personalvermittlung: Senior IT-Projectmanager (all genders): Microsoft-Gro\u00dfprojekte",
+    "link": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-it-projectmanager-all-genders-microsoft-grossprojekte-berlin-300417",
+    "summary": "Diese Position ist weit mehr als klassische Projektleitung. Hier \u00fcbernehmen Sie die eigenst\u00e4ndige Gesamtverantwortung f\u00fcr strategisch bedeutende Microsoft-Gro\u00dfprojekte. Mit Ihrer Erfahrung, ausgepr\u00e4gten F\u00fchrungskompetenz und einem souver\u00e4n\u2026",
     "matched_keywords": [
-      "python",
-      "software engineer"
+      "remote"
     ],
-    "published": "Tue, 08 Dec 2026 03:08:41 +0000",
-    "published_iso": "2026-12-08T03:08:41+00:00",
-    "badges": [
-      "\ud83d\udec2 Visa Sponsored"
-    ],
+    "published": "Tue, 08 Dec 2026 15:30:55 +0000",
+    "published_iso": "2026-12-08T15:30:55+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -1149,7 +1498,7 @@
     "source_name": "CryptoJobsList",
     "title": "Security Architect",
     "link": "https://cryptojobslist.com/jobs/security-architect-at-blockstream",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Security Jobs \u2022 Cryptocurrency Backend Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Web3 Cryptography Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Web3 Jobs Blockstream was founded in 2014 by Dr. Adam Back and a group of f\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Security Jobs \u2022 Blockchain Backend Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Web3 Cryptography Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Web3 Jobs Blockstream was founded in 2014 by Dr. Adam Back and a group of fellow cryp\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1161,18 +1510,18 @@
     "deadline": ""
   },
   {
-    "item_id": "dcc179b58c8c3f04",
+    "item_id": "5f8a5d09d0d04a88",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "MedZed: HR Systems and Benefits Analyst - Remote",
-    "link": "https://weworkremotely.com/remote-jobs/medzed-hr-systems-and-benefits-analyst-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "summary": "Headquarters: San Antonio, Texas, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b5c3b72a-0075-4173-a14d-5e44badc4c59 HR Systems & Benefits Analyst Department: Human Resources Reports To\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "mi.ro Personalvermittlung: Softwareprojekt-Retter (m/w/d) gesucht: Bring kritische Projekte zur\u00fcck auf Erfolgskurs",
+    "link": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/softwareprojekt-retter-gesucht-bring-kritische-projekte-zuruck-auf-erfolgskurs-berlin-368124",
+    "summary": "IT-Turnaround Manager (all genders): \u00dcbernimm das Steuer, wenn Millionenprojekte ins Wanken geraten! Aufgaben Als versierter Projekt- oder Programmmanager \u00fcbernimmst Du eine Schl\u00fcsselrolle bei der Neuausrichtung anspruchsvoller IT-Projekte\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 01:20:10 +0000",
-    "published_iso": "2026-12-08T01:20:10+00:00",
+    "published": "Tue, 08 Dec 2026 15:30:54 +0000",
+    "published_iso": "2026-12-08T15:30:54+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1201,7 +1550,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Manager, Enterprise Payments",
     "link": "https://cryptojobslist.com/jobs/senior-manager-enterprise-payments-remote-at-stellar-development-foundation",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Business Development Jobs \u2022 Web3 Manager Jobs \u2022 Cryptocurrency Finance Jobs \u2022 Web3 DeFi Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Blockchain Payments Jobs Interested in working on cutting-edge blockc\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Business Development Jobs \u2022 Cryptocurrency Manager Jobs \u2022 Blockchain Finance Jobs \u2022 Cryptocurrency DeFi Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Blockchain Payments Jobs Interested in work\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1213,18 +1562,18 @@
     "deadline": ""
   },
   {
-    "item_id": "1fa1e61e7ebdb51a",
+    "item_id": "63951d994c190eb8",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Arbeitnow Remote & Visa",
-    "title": "Intero Integrity Services: Senior Integrity Engineer",
-    "link": "https://www.arbeitnow.nl/jobs/companies/intero-integrity-services/remote-senior-integrity-engineer-tricht-19744",
-    "summary": "Senior Integrity Engineer Europe | Remote (hybrid near an Intero office) | 32-40 hours An inspection shows a client what is wrong. You show them what to do about it. Are you the integrity engineer people turn to when the inspection data is\u2026",
+    "source_name": "We Work Remotely",
+    "title": "CVEDIA: Marketing Manager - Remote - Full Time",
+    "link": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Warsaw, Poland URL: https://www.cvedia.com/ Hi, we're CVEDIA We build AI video analytics that help organizations keep people and places safer and run more efficiently. We work with system integrators, distributors, and VMS pa\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 00:31:41 +0000",
-    "published_iso": "2026-12-08T00:31:41+00:00",
+    "published": "Tue, 08 Dec 2026 15:04:22 +0000",
+    "published_iso": "2026-12-08T15:04:22+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1253,7 +1602,7 @@
     "source_name": "CryptoJobsList",
     "title": "Product Manager, Currency Expansion & Payments - Europe",
     "link": "https://cryptojobslist.com/jobs/product-manager-currency-expansion-london-uk-at-openfx",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Product Manager Jobs \u2022 Cryptocurrency Finance Jobs \u2022 Blockchain Stablecoin Jobs \u2022 Cryptocurrency Remote Europe Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Web3 Payments Jobs About Us OpenFX is on a mission to move money\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Product Manager Jobs \u2022 Web3 Finance Jobs \u2022 Web3 Stablecoin Jobs \u2022 Blockchain Remote Europe Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Payments Jobs About Us OpenFX is on a mission to move money as freely as data, u\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1265,18 +1614,18 @@
     "deadline": ""
   },
   {
-    "item_id": "f254faaa686df11f",
+    "item_id": "da48e175a39889b2",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "SaniSure: Inside Sales Representative (Remote)",
-    "link": "https://weworkremotely.com/remote-jobs/sanisure-inside-sales-representative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "summary": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2d1c054e-0c2d-48d4-b489-4873f0951664 Remote Position: Based in the USA About SaniSure SaniSure is a high-growth multinational manufacturer\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Global App Testing: Freelance German-Speaking Usability Test Moderator",
+    "link": "https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273",
+    "summary": "About Global App Testing Global App Testing provides on-demand crowdtesting by combining automation and intelligent crowdsourcing with over 60,000 professional testers across 150+ countries. Leading brands rely on this approach for fast an\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Tue, 08 Dec 2026 00:20:09 +0000",
-    "published_iso": "2026-12-08T00:20:09+00:00",
+    "published": "Tue, 08 Dec 2026 15:01:08 +0000",
+    "published_iso": "2026-12-08T15:01:08+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1306,7 +1655,7 @@
     "source_name": "CryptoJobsList",
     "title": "Associate Manager, Internal Audit",
     "link": "https://cryptojobslist.com/jobs/associate-manager-internal-audit-remote-uk-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Manager Jobs \u2022 Cryptocurrency Finance Jobs \u2022 Web3 Compliance Jobs \u2022 Web3 Remote Europe Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs \u2022 Web3\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Manager Jobs \u2022 Cryptocurrency Finance Jobs \u2022 Web3 Compliance Jobs \u2022 Cryptocurrency Remote Europe Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs \u2022 Web3 Au\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1319,19 +1668,19 @@
     "deadline": ""
   },
   {
-    "item_id": "438eff344aa6dd62",
+    "item_id": "c6f8bf836e035a73",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Raya: Senior Backend Engineer, Places",
-    "link": "https://weworkremotely.com/remote-jobs/raya-senior-backend-engineer-places?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "summary": "Headquarters: Remote We are seeking a Senior Backend Engineer to join the Places team. Places is a separate consumer product within Raya, and our server team builds and operates the systems behind it in TypeScript and Node.js: conversation\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Medicoda: Senior Backend Engineer",
+    "link": "https://www.arbeitnow.com/jobs/companies/medicoda/senior-backend-engineer-berlin-1887",
+    "summary": "About Medicoda Growing cost pressure in the German healthcare system presents hospitals with a major challenge: they must meet increasingly complex requirements to receive full and accurate payment for the care they provide. At the same ti\u2026",
     "matched_keywords": [
       "backend",
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 22:40:08 +0000",
-    "published_iso": "2026-12-07T22:40:08+00:00",
+    "published": "Tue, 08 Dec 2026 15:01:07 +0000",
+    "published_iso": "2026-12-08T15:01:07+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1360,7 +1709,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Product Designer, Consumer Mobile",
     "link": "https://cryptojobslist.com/jobs/senior-product-designer-consumer-mobile-remote-at-ondo-finance",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Product Designer Jobs \u2022 Cryptocurrency Mobile Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs About the company Hi, we're Ondo Finance. Our mission is to provide ins\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Product Designer Jobs \u2022 Web3 Mobile Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Full Time Jobs About the company Hi, we're Ondo Finance. Our mission is to provide institutional\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1371,18 +1720,18 @@
     "deadline": ""
   },
   {
-    "item_id": "5a3c8c2e1982dfb0",
+    "item_id": "c38ea9d21aa198a2",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Valsoft Corporation: Partner Manager",
-    "link": "https://weworkremotely.com/remote-jobs/valsoft-corporation-partner-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "summary": "Headquarters: Canada Channel Partner Manager Jazzware | Remote ABOUT JAZZWARE Jazzware builds the software that connects hotel phone systems to property management systems, plus a growing set of AI products such as JazzConcierge, our AI vo\u2026",
+    "title": "Offchain Labs: GRC Manager",
+    "link": "https://weworkremotely.com/remote-jobs/offchain-labs-grc-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "summary": "Headquarters: Remote At Offchain Labs, we aren\u2019t just building products: we\u2019re leading a movement. As pioneers in blockchain scalability and security, we're at the forefront of transforming how the world interacts with decentralized applic\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 21:20:08 +0000",
-    "published_iso": "2026-12-07T21:20:08+00:00",
+    "published": "Tue, 08 Dec 2026 14:20:12 +0000",
+    "published_iso": "2026-12-08T14:20:12+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1412,7 +1761,7 @@
     "source_name": "CryptoJobsList",
     "title": "Specialist Solutions Architect, Crypto & Stablecoins",
     "link": "https://cryptojobslist.com/jobs/specialist-solutions-architect-crypto-remote-in-united-states-at-stripe",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Stablecoin Jobs \u2022 Web3 Business Development Jobs \u2022 Web3 Sales Jobs \u2022 Web3 Remote USA Jobs \u2022 Web3 Remote Jobs As a Specialist Solution Architect for Crypto and Stablecoins, you'll lead\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs \u2022 Blockchain Business Development Jobs \u2022 Blockchain Sales Jobs \u2022 Web3 Remote USA Jobs \u2022 Web3 Remote Jobs As a Specialist Solution Architect for Crypto and Stablecoins, you'll lead in-\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1423,19 +1772,22 @@
     "deadline": ""
   },
   {
-    "item_id": "8a32b83dc5205981",
+    "item_id": "78638bb5c754a241",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Ottimate: Enablement Consultant",
-    "link": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "summary": "Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Team Lead, Enablement About the Role As an Enablement Consultant, you will teach client teams to work in the Ottimate platform as they work towards their go\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "1KOMMA5\u02da: Junior Technical B2B Support / Elektrotechnik im Innendienst (m/w/d)",
+    "link": "https://www.arbeitnow.com/jobs/companies/1komma50/junior-technical-b2b-support-elektrotechnik-im-innendienst-berlin-140164",
+    "summary": "1KOMMA5\u00b0 Bei 1KOMMA5\u00b0 verfolgen wir eine Vision: Living on wind and sunlight forever for free . Daf\u00fcr bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software zusamme\u2026",
     "matched_keywords": [
-      "remote"
+      "remote",
+      "junior"
     ],
-    "published": "Mon, 07 Dec 2026 19:20:10 +0000",
-    "published_iso": "2026-12-07T19:20:10+00:00",
-    "badges": [],
+    "published": "Tue, 08 Dec 2026 14:01:08 +0000",
+    "published_iso": "2026-12-08T14:01:08+00:00",
+    "badges": [
+      "\ud83d\udfe2 Entry / Intern"
+    ],
     "deadline": ""
   },
   {
@@ -1462,7 +1814,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Machine Learning Platform Engineer(Platform - Identity)",
     "link": "https://cryptojobslist.com/jobs/senior-machine-learning-platform-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Machine Learning Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs Senior Machine Learning\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Machine Learning Jobs \u2022 Blockchain Engineering Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs Senior Machine Learnin\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1473,18 +1825,18 @@
     "deadline": ""
   },
   {
-    "item_id": "f95e691dfe28ba34",
+    "item_id": "b9067263ae7452c0",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Ottimate: Implementation Lead",
-    "link": "https://weworkremotely.com/remote-jobs/ottimate-implementation-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "summary": "Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Manager, Implementation About the Role The Implementation Lead owns each client engagement from kickoff through go-live and transition to Customer Success a\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "N12h Digital GmbH: Customer Success Manager (m/w/d) eNoVA-Editor",
+    "link": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-195200",
+    "summary": "\u00dcber N12h Digital GmbH Wir sind die N12h GmbH aus Stuttgart und machen Verwaltungen, Hochschulen und Unternehmen digitaler. Wir beraten, unterst\u00fctzen im Betrieb, schulen und bauen L\u00f6sungen mit formcycle und n8n - und nun den eNoVA-Editor.\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 19:00:10 +0000",
-    "published_iso": "2026-12-07T19:00:10+00:00",
+    "published": "Tue, 08 Dec 2026 14:01:07 +0000",
+    "published_iso": "2026-12-08T14:01:07+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1512,9 +1864,10 @@
     "source_name": "CryptoJobsList",
     "title": "M&A and Accounting Policy Manager",
     "link": "https://cryptojobslist.com/jobs/m-a-and-accounting-policy-manager-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Accounting Jobs \u2022 Cryptocurrency Finance Jobs \u2022 Cryptocurrency Manager Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs As an M&A and Accounting Policy Manager on Coinba\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Accounting Jobs \u2022 Web3 Finance Jobs \u2022 Web3 Manager Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Stablecoin Jobs As an M&A and Accounting Policy Manager on Coinbase's Acc\u2026",
     "matched_keywords": [
-      "web3"
+      "web3",
+      "blockchain"
     ],
     "published": "",
     "published_iso": "",
@@ -1522,18 +1875,18 @@
     "deadline": ""
   },
   {
-    "item_id": "03fcf297baf7f046",
+    "item_id": "bf68459b2f205e0c",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Ottimate: Payment Operations Team Lead",
-    "link": "https://weworkremotely.com/remote-jobs/ottimate-payment-operations-team-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "summary": "Headquarters: United States Location: US/Remote About The Role Ottimate is seeking a highly organized and proactive Payment Operations Team Lead to provide day-to-day leadership for the Payment Operations Analyst team. This role is respons\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "A-LEVEL: Senior SEA / Google Ads Account Manager (m/w/d)",
+    "link": "https://www.arbeitnow.com/jobs/companies/a-level/senior-sea-google-ads-account-manager-berlin-12705",
+    "summary": "Du f\u00fchrst ein eigenes Portfolio von rund 8\u201310 E-Commerce-Kunden ab 1 Mio. \u20ac Jahresumsatz \u2013 von der Kontostrategie bis zum Kundencall. F\u00fcr die Online-Shops, mit denen wir arbeiten, ist Google Ads kein Kanal unter vielen. Es ist einer ihrer\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:40:14 +0000",
-    "published_iso": "2026-12-07T18:40:14+00:00",
+    "published": "Tue, 08 Dec 2026 13:32:01 +0000",
+    "published_iso": "2026-12-08T13:32:01+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1560,7 +1913,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Product Designer",
     "link": "https://cryptojobslist.com/jobs/senior-product-designer-san-francisco-united-states-at-alchemy",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Product Designer Jobs \u2022 Web3 Senior Jobs \u2022 Cryptocurrency Designer Jobs About The Role As a Product Designer you'll sit at the intersection of product design,\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Product Designer Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Web3 Designer Jobs About The Role As a Product Designer you'll sit at the intersection of product design, prod\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1571,18 +1924,18 @@
     "deadline": ""
   },
   {
-    "item_id": "5687a1e18cecd332",
+    "item_id": "5d1428655f842bc1",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Lattice: Account Executive - Mid Market",
-    "link": "https://weworkremotely.com/remote-jobs/lattice-account-executive-mid-market?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "summary": "Headquarters: Remote Lattice is the people platform where people and AI succeed together. We bring HR and AI tools together to help employees grow, managers lead, and companies build high-performing teams. By connecting performance, goals,\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Replit: VP Federal Strategy & Partnership",
+    "link": "https://www.arbeitnow.com/jobs/companies/replit/remote-vp-federal-strategy-partnership-183124",
+    "summary": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to applicati\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:43 +0000",
-    "published_iso": "2026-12-07T18:34:43+00:00",
+    "published": "Tue, 08 Dec 2026 12:40:22 +0000",
+    "published_iso": "2026-12-08T12:40:22+00:00",
     "badges": [
       "\ud83c\udf0d Worldwide"
     ],
@@ -1612,7 +1965,7 @@
     "source_name": "CryptoJobsList",
     "title": "Lead Product Designer",
     "link": "https://cryptojobslist.com/jobs/lead-product-designer-san-francisco-remote-first-in-us-at-circle",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Lead Level Jobs \u2022 Blockchain Designer Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Stablecoin Jobs Circle is looking for a Lead Product Designer to shape high-quality custom\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Lead Level Jobs \u2022 Web3 Designer Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Stablecoin Jobs Circle is looking for a Lead Product Designer to shape h\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1623,18 +1976,18 @@
     "deadline": ""
   },
   {
-    "item_id": "cefd5a5c83c52dfb",
+    "item_id": "6d1deb5507b5dd91",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "OKX: VIP Relationship Manager, Northeast Asia",
-    "link": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "summary": "Headquarters: Northeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giv\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Rillet: Head of Security",
+    "link": "https://www.arbeitnow.com/jobs/companies/rillet/remote-head-of-security-173751",
+    "summary": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams.\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:31 +0000",
-    "published_iso": "2026-12-07T18:34:31+00:00",
+    "published": "Tue, 08 Dec 2026 12:40:21 +0000",
+    "published_iso": "2026-12-08T12:40:21+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1661,7 +2014,7 @@
     "source_name": "CryptoJobsList",
     "title": "Engineering Manager \u2013 Growth Product",
     "link": "https://cryptojobslist.com/jobs/engineering-manager-growth-product-poland-brazil-uruguay-sweden-greece-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Engineering Manager Jobs \u2022 Cryptocurrency Backend Jobs \u2022 Web3 React Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Growth Jobs Building the Future of Open Finance Payward\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Engineering Manager Jobs \u2022 Blockchain Backend Jobs \u2022 Blockchain React Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Growth Jobs Building the Future of Open Finance Pa\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1673,20 +2026,22 @@
     "deadline": ""
   },
   {
-    "item_id": "0e4a9ca40b730d2a",
+    "item_id": "79f317c6a745e1de",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Sezzle: Senior Software Engineer (Brazil)",
-    "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "summary": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payme\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "The Exploration Company: TPS Intern",
+    "link": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tps-intern-bordeaux-45542",
+    "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as talented TPS Intern to help us in our mission by supporting the Thermal Protection System (TPS) team by developing tools and processes needed to refur\u2026",
     "matched_keywords": [
-      "remote",
-      "software engineer"
+      "intern"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:27 +0000",
-    "published_iso": "2026-12-07T18:34:27+00:00",
-    "badges": [],
+    "published": "Tue, 08 Dec 2026 12:40:20 +0000",
+    "published_iso": "2026-12-08T12:40:20+00:00",
+    "badges": [
+      "\ud83d\udec2 Visa Sponsored",
+      "\ud83d\udfe2 Entry / Intern"
+    ],
     "deadline": ""
   },
   {
@@ -1712,7 +2067,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Compliance Operations Analyst (KYB)",
     "link": "https://cryptojobslist.com/jobs/senior-compliance-operations-analyst-remote-at-plasma",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Compliance Jobs \u2022 Cryptocurrency KYC Jobs \u2022 Cryptocurrency Customer Support Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Web3 Jobs About Plasma Plasma is building the primary account for globa\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Compliance Jobs \u2022 Web3 KYC Jobs \u2022 Blockchain Customer Support Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Web3 Jobs About Plasma Plasma is building the primary account for global mo\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1724,18 +2079,18 @@
     "deadline": ""
   },
   {
-    "item_id": "91af6aea3b745d75",
+    "item_id": "a1a5fa470a7954c7",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "OKX: Institution Growth & Business Management Manager",
-    "link": "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "summary": "Headquarters: Remote Roles - APAC Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Ideasoft: Business Analyst",
+    "link": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-business-analyst-440521",
+    "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep block\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:26 +0000",
-    "published_iso": "2026-12-07T18:34:26+00:00",
+    "published": "Tue, 08 Dec 2026 12:40:18 +0000",
+    "published_iso": "2026-12-08T12:40:18+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1762,7 +2117,7 @@
     "source_name": "CryptoJobsList",
     "title": "FinCrime Analyst",
     "link": "https://cryptojobslist.com/jobs/fincrime-analyst-buenos-aires-argentina-colombia-at-arq",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Compliance Jobs \u2022 Cryptocurrency Aml Jobs \u2022 Cryptocurrency Customer Support Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs About ARQ ARQ is one of the fast\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Compliance Jobs \u2022 Cryptocurrency Aml Jobs \u2022 Blockchain Customer Support Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs About ARQ ARQ is one of the fastest-growing fi\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1774,19 +2129,18 @@
     "deadline": ""
   },
   {
-    "item_id": "da1e303ed333c714",
+    "item_id": "0f08c76c7ff5b4da",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Sezzle: Senior Software Engineer (Argentina)",
-    "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "summary": "Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond pa\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Ideasoft: Open Application \u2013 Join Our Talent Community",
+    "link": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-open-application-join-our-talent-community-384853",
+    "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep block\u2026",
     "matched_keywords": [
-      "remote",
-      "software engineer"
+      "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:22 +0000",
-    "published_iso": "2026-12-07T18:34:22+00:00",
+    "published": "Tue, 08 Dec 2026 12:40:18 +0000",
+    "published_iso": "2026-12-08T12:40:18+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1813,9 +2167,10 @@
     "source_name": "CryptoJobsList",
     "title": "KOL Lead, APAC",
     "link": "https://cryptojobslist.com/jobs/kol-lead-apac-hong-kong-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Marketing Jobs \u2022 Web3 Business Development Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken,\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Marketing Jobs \u2022 Cryptocurrency Business Development Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTra\u2026",
     "matched_keywords": [
-      "web3"
+      "web3",
+      "blockchain"
     ],
     "published": "",
     "published_iso": "",
@@ -1823,18 +2178,18 @@
     "deadline": ""
   },
   {
-    "item_id": "019f417c6e505253",
+    "item_id": "49097f899b92535b",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Dropbox: Senior Corporate Enterprise Platform Engineer, Windows",
-    "link": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: Remote - US: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox\u2019s Windows endpoint platform. You will bring deep Windows and Intune expertise, mak\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Ideasoft: Node.js Engineer (blockchain experience)",
+    "link": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-nodejs-engineer-blockchain-experience-383696",
+    "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep block\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:21 +0000",
-    "published_iso": "2026-12-07T18:34:21+00:00",
+    "published": "Tue, 08 Dec 2026 12:40:18 +0000",
+    "published_iso": "2026-12-08T12:40:18+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1862,7 +2217,7 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Software Engineer",
     "link": "https://cryptojobslist.com/jobs/staff-software-engineer-remote-israel-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Security Jobs \u2022 Web3 Engineering Jobs \u2022 Blockchain Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Lead Level Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs As a Staff Software Engineer within the Secur\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Security Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Lead Level Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs As a Staff Software Engineer within the Secur\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -1874,21 +2229,19 @@
     "deadline": ""
   },
   {
-    "item_id": "ee60757a824e2561",
+    "item_id": "a0931ea0adddda7f",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Ping Identity: Technical Account Manager",
-    "link": "https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Ideasoft: Frontend Engineer",
+    "link": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-frontend-engineer-310503",
+    "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep block\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:07 +0000",
-    "published_iso": "2026-12-07T18:34:07+00:00",
-    "badges": [
-      "\ud83c\udf0d Worldwide"
-    ],
+    "published": "Tue, 08 Dec 2026 12:40:18 +0000",
+    "published_iso": "2026-12-08T12:40:18+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -1914,7 +2267,7 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Product Designer, Equities & Options",
     "link": "https://cryptojobslist.com/jobs/staff-product-designer-equities-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Designer Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Blockchain Web3 Jobs Coinbase\u2019s Equities & Options team builds intuitive, powerful investing and trading experiences, connecting disc\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Designer Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Web3 Web3 Jobs Coinbase\u2019s Equities & Options team builds intuitive, powerful investing and trading experiences, connecting discovery, researc\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1925,18 +2278,18 @@
     "deadline": ""
   },
   {
-    "item_id": "5469fec9e4981f59",
+    "item_id": "2f394d9d68c45bd7",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "LaunchDarkly: Director, GTM Finance",
-    "link": "https://weworkremotely.com/remote-jobs/launchdarkly-director-gtm-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "summary": "Headquarters: Remote - US About the Job: LaunchDarkly is seeking a Director, GTM Finance to lead financial strategy, planning and performance management of our go-to-market organization. This role will serve as a strategic finance partner\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "NXT Hero GmbH: Senior SAP-EWM-Berater (m/w/d)",
+    "link": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
+    "summary": "F\u00fcr ein international t\u00e4tiges IT-Beratungshaus mit Schwerpunkt auf SAP-Transformationen suchen wir einen erfahrenen SAP-EWM-Berater. Du arbeitest direkt in Kundenprojekten und begleitest Unternehmen bei der Konzeption und Umsetzung moderne\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:34:01 +0000",
-    "published_iso": "2026-12-07T18:34:01+00:00",
+    "published": "Tue, 08 Dec 2026 12:30:57 +0000",
+    "published_iso": "2026-12-08T12:30:57+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -1963,7 +2316,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Copywriter",
     "link": "https://cryptojobslist.com/jobs/senior-copywriter-remote-us-at-ondo-finance",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Copywriter Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Blockchain Web3 Jobs About the company Hi, we're Ondo Finance. Our mission is to provide institutional-grade\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Copywriter Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Web3 Jobs About the company Hi, we're Ondo Finance. Our mission is to provide institutional-grade, blockchain-e\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -1974,21 +2327,19 @@
     "deadline": ""
   },
   {
-    "item_id": "ae9c7956e98836a6",
+    "item_id": "cfe984377d3339f6",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Ping Identity: Director, Sales - Healthcare",
-    "link": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our\u2026",
+    "title": "&Open: Enterprise Account Manager - Remote US - San Francisco Bay/New York Area",
+    "link": "https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "summary": "Headquarters: Remote US About &Open We're the global gifting platform for companies that care. Our platform sources and sends gifts globally at scale, while our team supports with taste, thought and attention to detail. From creative and s\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:57 +0000",
-    "published_iso": "2026-12-07T18:33:57+00:00",
-    "badges": [
-      "\ud83c\udf0d Worldwide"
-    ],
+    "published": "Tue, 08 Dec 2026 12:20:19 +0000",
+    "published_iso": "2026-12-08T12:20:19+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -2017,7 +2368,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Content Marketing Manager, Institutional",
     "link": "https://cryptojobslist.com/jobs/senior-content-marketing-manager-remote-at-stellar-development-foundation-1",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Content Marketing Jobs \u2022 Blockchain Web3 Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs Interested in working on cutting-edge blockchain technology and creating equitable access to the g\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Content Marketing Jobs \u2022 Blockchain Web3 Jobs \u2022 Blockchain Senior Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Full Time Jobs Interested in working on cutting-edge blockchain technology and creating equitable access to the g\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -2028,18 +2379,18 @@
     "deadline": ""
   },
   {
-    "item_id": "3ff36dd9c2da14d7",
+    "item_id": "8fe42557754e185a",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Tines: Senior GRC Analyst",
-    "link": "https://weworkremotely.com/remote-jobs/tines-senior-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "summary": "Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "flowbild: Performance Marketing Manager:in (Meta & Google Ads) \u2013 Teilzeit oder Freelance, remote m\u00f6glich",
+    "link": "https://www.arbeitnow.com/jobs/companies/flowbild/performance-marketing-managerin-meta-google-ads-teilzeit-oder-freelance-remote-moglich-berlin-332060",
+    "summary": "\u00dcber flowbild flowbild ist eine Video- und Social-Media-Agentur am Bodensee. Wir produzieren Content, der gut aussieht und verkauft \u2013 und suchen jemanden, der unsere Kampagnen dahinter sauber steuert. Teilzeit (10\u201315 h/Woche) oder auf Free\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:32 +0000",
-    "published_iso": "2026-12-07T18:33:32+00:00",
+    "published": "Tue, 08 Dec 2026 12:01:11 +0000",
+    "published_iso": "2026-12-08T12:01:11+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2066,7 +2417,7 @@
     "source_name": "CryptoJobsList",
     "title": "Engineering Manager - Platform (FinHub - Financial Intelligence)",
     "link": "https://cryptojobslist.com/jobs/engineering-manager-platform-finhub-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Engineering Manager Jobs \u2022 Blockchain Backend Jobs \u2022 Web3 DevOps Jobs \u2022 Blockchain Full Stack Jobs \u2022 Cryptocurrency Remote USA Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Stablecoin\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Engineering Manager Jobs \u2022 Web3 Backend Jobs \u2022 Cryptocurrency DevOps Jobs \u2022 Web3 Full Stack Jobs \u2022 Cryptocurrency Remote USA Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs As an Engin\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -2078,18 +2429,18 @@
     "deadline": ""
   },
   {
-    "item_id": "df1f3458e6b6ea8c",
+    "item_id": "7715101a3fc854bd",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Tines: GRC Analyst",
-    "link": "https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "summary": "Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "hey contact heroes GmbH: Kundenberater Telekommunikation (m/w/d) | 100% Homeoffice",
+    "link": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/kundenberater-telekommunikation-100-homeoffice-berlin-112604",
+    "summary": "Deutschland | Remote | Festanstellung | Vollzeit oder Teilzeit Du hast Freude am Kundenkontakt, arbeitest serviceorientiert und m\u00f6chtest Menschen bei ihren Anliegen rund um Mobilfunk und Telekommunikation unterst\u00fctzen? Dann bist Du bei uns\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:29 +0000",
-    "published_iso": "2026-12-07T18:33:29+00:00",
+    "published": "Tue, 08 Dec 2026 11:30:50 +0000",
+    "published_iso": "2026-12-08T11:30:50+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2120,7 +2471,7 @@
     "source_name": "CryptoJobsList",
     "title": "Staff Software Engineer, Developer Infrastructure",
     "link": "https://cryptojobslist.com/jobs/staff-software-engineer-developer-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Engineering Jobs \u2022 Cryptocurrency DevOps Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Lead Level Jobs \u2022 Web3 Golang Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Stablecoin Jobs Coinbase's D\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Cryptocurrency DevOps Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Lead Level Jobs \u2022 Blockchain Golang Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Web3 Stablecoin Jobs Coinbase\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -2133,18 +2484,18 @@
     "deadline": ""
   },
   {
-    "item_id": "a176582e82cd2146",
+    "item_id": "80e3afc705bb8bcf",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Tailscale: Product Manager, Workload Connectivity",
-    "link": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "summary": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to appl\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "Lightly AG: AI Operations Monitor \u2013 Digital Operations & Incident Response",
+    "link": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+    "summary": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visua\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:24 +0000",
-    "published_iso": "2026-12-07T18:33:24+00:00",
+    "published": "Tue, 08 Dec 2026 11:01:02 +0000",
+    "published_iso": "2026-12-08T11:01:02+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2174,7 +2525,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior DevOps Engineer - APAC (Platform & Reliability)",
     "link": "https://cryptojobslist.com/jobs/senior-devops-engineer-apac-platform-remote-at-blockstream",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain DevOps Jobs \u2022 Web3 SRE Jobs \u2022 Blockchain Kubernetes Jobs \u2022 Cryptocurrency Infrastructure Jobs \u2022 Blockchain Senior Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Web3 Jobs Blockstream was founded in 2014 by Dr. Adam Back\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain DevOps Jobs \u2022 Blockchain SRE Jobs \u2022 Blockchain Kubernetes Jobs \u2022 Cryptocurrency Infrastructure Jobs \u2022 Web3 Senior Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Web3 Jobs Blockstream was founded in 2014 by Dr. Adam B\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -2185,18 +2536,19 @@
     "deadline": ""
   },
   {
-    "item_id": "80bd35fde3472824",
+    "item_id": "dfb2d27198b4f886",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Instacart: Sales Executive II, Strategic",
-    "link": "https://weworkremotely.com/remote-jobs/instacart-sales-executive-ii-strategic?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it togeth\u2026",
+    "title": "Seeq: Senior Backend Software Engineer - AI",
+    "link": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "summary": "Headquarters: United States Seeq builds advanced analytics software for customers in process manufacturing industries such as pharmaceuticals, mining, renewables, and energy \u2014 organizations with massive amounts of time-series and event dat\u2026",
     "matched_keywords": [
-      "remote"
+      "backend",
+      "software engineer"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:24 +0000",
-    "published_iso": "2026-12-07T18:33:24+00:00",
+    "published": "Tue, 08 Dec 2026 10:20:08 +0000",
+    "published_iso": "2026-12-08T10:20:08+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2227,7 +2579,7 @@
     "source_name": "CryptoJobsList",
     "title": "Marketing Operations Specialist, SEO/AEO",
     "link": "https://cryptojobslist.com/jobs/marketing-operations-specialist-seo-aeo-united-states-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Seo Jobs \u2022 Web3 Content Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader,\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Seo Jobs \u2022 Web3 Content Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Paywa\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -2238,18 +2590,18 @@
     "deadline": ""
   },
   {
-    "item_id": "8b542b07161ac075",
+    "item_id": "c6f715ba64a630a0",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Instacart: Sales Engineer",
-    "link": "https://weworkremotely.com/remote-jobs/instacart-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "summary": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it togeth\u2026",
+    "title": "ECP: Lead Software Engineer, Clinical",
+    "link": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "summary": "Headquarters: Chicago, Illinois, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expan\u2026",
     "matched_keywords": [
-      "remote"
+      "software engineer"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:12 +0000",
-    "published_iso": "2026-12-07T18:33:12+00:00",
+    "published": "Tue, 08 Dec 2026 09:40:09 +0000",
+    "published_iso": "2026-12-08T09:40:09+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2276,7 +2628,7 @@
     "source_name": "CryptoJobsList",
     "title": "SEO/AEO Specialist",
     "link": "https://cryptojobslist.com/jobs/seo-aeo-specialist-london-united-kingdom-brazil-united-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Seo Jobs \u2022 Web3 Content Marketing Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Seo Jobs \u2022 Web3 Content Marketing Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStock\u2026",
     "matched_keywords": [
       "web3"
     ],
@@ -2286,18 +2638,18 @@
     "deadline": ""
   },
   {
-    "item_id": "20beaec24651c790",
+    "item_id": "1b5a28d54f6feabb",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Affirm: Manager, Machine Learning Engineering, Checkout",
-    "link": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: Remote UK At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Join Affirm as a Machine Learning En\u2026",
+    "source_name": "Arbeitnow Remote & Visa",
+    "title": "RH Partners: Responsable commercial EPI H/F",
+    "link": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-commercial-epi-h-f-bordeaux-442329",
+    "summary": "L\u2019entreprise Notre client est un groupe belge reconnu \u00e0 l\u2019\u00e9chelle europ\u00e9enne pour son expertise dans les \u00e9quipements de protection individuelle. \u00c0 travers sa marque SIP Protection, il con\u00e7oit des v\u00eatements et \u00e9quipements techniques d\u00e9di\u00e9s\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:12 +0000",
-    "published_iso": "2026-12-07T18:33:12+00:00",
+    "published": "Tue, 08 Dec 2026 06:31:20 +0000",
+    "published_iso": "2026-12-08T06:31:20+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2324,7 +2676,7 @@
     "source_name": "CryptoJobsList",
     "title": "Social Media and Content Lead",
     "link": "https://cryptojobslist.com/jobs/social-media-and-content-lead-united-states-at-paxos",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Content Marketing Jobs \u2022 Web3 Social Media Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs Applying to Paxos? Our only careers site is paxos.com/careers , and we only re\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Content Marketing Jobs \u2022 Cryptocurrency Social Media Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs Applying to Paxos? Our only careers site is paxos.com/careers , and we only recruit via @ paxo\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -2335,18 +2687,18 @@
     "deadline": ""
   },
   {
-    "item_id": "ef7e192685f3cb66",
+    "item_id": "7b25e873ced38f92",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Samsara: Enterprise Core Account Executive - Public Sector (Arizona)",
-    "link": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-account-executive-public-sector-arizona?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "summary": "Headquarters: Remote - AZ Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to devel\u2026",
+    "title": "Grafana Labs: Sales Development Representative | France | Remote",
+    "link": "https://weworkremotely.com/remote-jobs/grafana-labs-sales-development-representative-france-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: France (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at s\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:12 +0000",
-    "published_iso": "2026-12-07T18:33:12+00:00",
+    "published": "Tue, 08 Dec 2026 06:05:12 +0000",
+    "published_iso": "2026-12-08T06:05:12+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2376,9 +2728,10 @@
     "source_name": "CryptoJobsList",
     "title": "Customer Support Specialist",
     "link": "https://cryptojobslist.com/jobs/customer-support-specialist-remote-at-relay-uneven-labs",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Customer Support Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs About us Relay is a cross-chain payments protocol that provides instant, low-cost cross-chain bridging, swaps, and transact\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Customer Support Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Full Time Jobs About us Relay is a cross-chain payments protocol that provides instant, low-cost cross-chain bridging, swaps, and transactions. We\u2026",
     "matched_keywords": [
       "web3",
+      "blockchain",
       "protocol"
     ],
     "published": "",
@@ -2387,18 +2740,18 @@
     "deadline": ""
   },
   {
-    "item_id": "32a1a483d8ec465e",
+    "item_id": "54eb8add95590796",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Reddit: Senior Machine Learning Engineer",
-    "link": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "summary": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote,\u2026",
+    "title": "Okta: Vice President of Enterprise Sales, East",
+    "link": "https://weworkremotely.com/remote-jobs/okta-vice-president-of-enterprise-sales-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Massachusetts Remote; New York, New York, United States; Washington, District of Columbia, United States Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by buildin\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:12 +0000",
-    "published_iso": "2026-12-07T18:33:12+00:00",
+    "published": "Tue, 08 Dec 2026 06:05:12 +0000",
+    "published_iso": "2026-12-08T06:05:12+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2428,7 +2781,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Product Manager - Social Experience",
     "link": "https://cryptojobslist.com/jobs/senior-product-manager-social-london-united-kingdom-brazil-united-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Product Manager Jobs \u2022 Web3 Designer Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakou\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Product Manager Jobs \u2022 Blockchain Designer Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -2440,18 +2793,18 @@
     "deadline": ""
   },
   {
-    "item_id": "2721dfb51941e355",
+    "item_id": "4b4ac8c36e238fb3",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Samsara: Customer Success Account Manager",
-    "link": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "summary": "Headquarters: Remote - Mexico Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to d\u2026",
+    "title": "Samsara: Enterprise Core Sales Engineer - DACH",
+    "link": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "summary": "Headquarters: Remote - Germany Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:12 +0000",
-    "published_iso": "2026-12-07T18:33:12+00:00",
+    "published": "Tue, 08 Dec 2026 06:05:12 +0000",
+    "published_iso": "2026-12-08T06:05:12+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2479,7 +2832,7 @@
     "source_name": "CryptoJobsList",
     "title": "Senior Finance Systems Analyst",
     "link": "https://cryptojobslist.com/jobs/senior-finance-systems-analyst-san-francisco-salt-lake-city-phoenix-at-circle",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Finance Jobs \u2022 Web3 Senior Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Web3 Stablecoin Jobs Circle is looking for a Senior Finance Systems Analyst to join the growing Finance Sy\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Finance Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Blockchain Remote Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Web3 Jobs \u2022 Cryptocurrency Stablecoin Jobs Circle is looking for a Senior Finance Systems Analyst to join the growing Fi\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -2491,21 +2844,19 @@
     "deadline": ""
   },
   {
-    "item_id": "170935c2fdbd7e00",
+    "item_id": "e09f793cb9d80795",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Twilio: Senior Engineer, Security Automation",
-    "link": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: Remote - US Who we are At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldw\u2026",
+    "title": "Grafana Labs: Regional Sales Director, Growth (Germany)",
+    "link": "https://weworkremotely.com/remote-jobs/grafana-labs-regional-sales-director-growth-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Germany (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:12 +0000",
-    "published_iso": "2026-12-07T18:33:12+00:00",
-    "badges": [
-      "\ud83c\udf0d Worldwide"
-    ],
+    "published": "Tue, 08 Dec 2026 06:05:01 +0000",
+    "published_iso": "2026-12-08T06:05:01+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -2533,7 +2884,7 @@
     "source_name": "CryptoJobsList",
     "title": "Recruiter",
     "link": "https://cryptojobslist.com/jobs/recruiter-new-york-united-states-united-kingdom-at-arq",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Recruiter Jobs \u2022 Web3 Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Stablecoin Jobs About ARQ ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Blockchain Recruiter Jobs \u2022 Blockchain Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Web3 Jobs \u2022 Blockchain Stablecoin Jobs About ARQ ARQ is one of the fastest-growing fintechs in the world. Our mission is to redef\u2026",
     "matched_keywords": [
       "web3",
       "blockchain"
@@ -2544,18 +2895,18 @@
     "deadline": ""
   },
   {
-    "item_id": "ff7ea135f07c8de2",
+    "item_id": "eb263e74b650393e",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Keeper Security: Senior Graphic Designer",
-    "link": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "summary": "Headquarters: Remote, US Description Keeper Security is hiring a talented and execution-oriented Senior Graphic Designer to join our design team. This is a 100% remote position from select locations, with an opportunity to work a hybrid sc\u2026",
+    "title": "Samsara: Enterprise Core Account Executive - Public Sector (Texas)",
+    "link": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-account-executive-public-sector-texas?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Remote - TX Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to devel\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:11 +0000",
-    "published_iso": "2026-12-07T18:33:11+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:58 +0000",
+    "published_iso": "2026-12-08T06:04:58+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2584,7 +2935,7 @@
     "source_name": "CryptoJobsList",
     "title": "Software Engineer, CDP - Payment Acceptance",
     "link": "https://cryptojobslist.com/jobs/software-engineer-cdp-payment-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Full Stack Jobs \u2022 Blockchain Backend Jobs \u2022 Web3 Frontend Jobs \u2022 Blockchain Golang Jobs \u2022 Blockchain Typescript Jobs \u2022 Blockchain Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Stablecoin Jobs \u2022 Web3 Payments Jo\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Full Stack Jobs \u2022 Blockchain Backend Jobs \u2022 Web3 Frontend Jobs \u2022 Cryptocurrency Golang Jobs \u2022 Cryptocurrency Typescript Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs \u2022 Cryptocurrency Payments\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -2599,18 +2950,18 @@
     "deadline": ""
   },
   {
-    "item_id": "0ae1f378c0b7d7c6",
+    "item_id": "16a079dc10388b3a",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Keeper Security: Senior Linux Engineer, Privileged Access",
-    "link": "https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Linux Systems Engineer to join our Privileged Access Management team and help build secure endpoint privilege management capabilities for Linux environments. This is a\u2026",
+    "title": "Tailscale: GTM Engineer",
+    "link": "https://weworkremotely.com/remote-jobs/tailscale-gtm-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "summary": "Headquarters: Remote (United Kingdom) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:11 +0000",
-    "published_iso": "2026-12-07T18:33:11+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:58 +0000",
+    "published_iso": "2026-12-08T06:04:58+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2637,7 +2988,7 @@
     "source_name": "CryptoJobsList",
     "title": "Weekend OTC Trader, Singapore",
     "link": "https://cryptojobslist.com/jobs/weekend-otc-trader-singapore-singapore-at-anchorage-digital",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Trading Jobs \u2022 Web3 Python Jobs \u2022 Blockchain Full Time Jobs \u2022 Blockchain Senior Jobs \u2022 Web3 Remote Jobs \u2022 Web3 Web3 Jobs \u2022 Web3 Stablecoin Jobs At Anchorage Digital, we are building the world\u2019s most advance\u2026",
+    "summary": "Tags: Web3 Jobs \u2022 Web3 Trading Jobs \u2022 Blockchain Python Jobs \u2022 Web3 Full Time Jobs \u2022 Web3 Senior Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Blockchain Stablecoin Jobs At Anchorage Digital, we are building the world\u2019s most advance\u2026",
     "matched_keywords": [
       "web3",
       "blockchain",
@@ -2649,21 +3000,19 @@
     "deadline": ""
   },
   {
-    "item_id": "4837fd478a3be692",
+    "item_id": "c013b8f4b56d763a",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Twilio: Senior Analytics Engineer",
-    "link": "https://weworkremotely.com/remote-jobs/twilio-senior-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: Remote - US Who we are At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldw\u2026",
+    "title": "Anthropic: Applied AI Architect, Public Sector (State & Local Government)",
+    "link": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-state-local-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "summary": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI system\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:33:00 +0000",
-    "published_iso": "2026-12-07T18:33:00+00:00",
-    "badges": [
-      "\ud83c\udf0d Worldwide"
-    ],
+    "published": "Tue, 08 Dec 2026 06:04:39 +0000",
+    "published_iso": "2026-12-08T06:04:39+00:00",
+    "badges": [],
     "deadline": ""
   },
   {
@@ -2705,19 +3054,18 @@
     "deadline": ""
   },
   {
-    "item_id": "deeba4a5251e74a9",
+    "item_id": "3c2e3daa897c64ab",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Mercury: Senior Software Engineer - Cards",
-    "link": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "summary": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States As the story goes, in 1949 Frank McNamara finished dinner at a New York restaurant and found he'd left his wallet in another suit. His fi\u2026",
+    "title": "Anthropic: Applied AI Architect, Public Sector (GovTech)",
+    "link": "https://weworkremotely.com/remote-jobs/anthropic-applied-ai-architect-public-sector-govtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "summary": "Headquarters: Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to b\u2026",
     "matched_keywords": [
-      "remote",
-      "software engineer"
+      "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:32:17 +0000",
-    "published_iso": "2026-12-07T18:32:17+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:39 +0000",
+    "published_iso": "2026-12-08T06:04:39+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2758,18 +3106,18 @@
     "deadline": ""
   },
   {
-    "item_id": "125f0671892a7768",
+    "item_id": "989e62744352456c",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "GitLab: Engineering Manager, SSCS: Supply Chain",
-    "link": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-sscs-supply-chain?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "summary": "Headquarters: Bangalore, India; Remote Ireland; Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase develope\u2026",
+    "title": "Pinterest: Director, Technical Program Management",
+    "link": "https://weworkremotely.com/remote-jobs/pinterest-director-technical-program-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest,\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:57 +0000",
-    "published_iso": "2026-12-07T18:31:57+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:27 +0000",
+    "published_iso": "2026-12-08T06:04:27+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2812,18 +3160,18 @@
     "deadline": ""
   },
   {
-    "item_id": "5ca31969d6821035",
+    "item_id": "2524459351746d9b",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Pendo: Creative Producer",
-    "link": "https://weworkremotely.com/remote-jobs/pendo-creative-producer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: Raleigh, NC / New York, NY / Remote The Team + The Role The Studio is Pendo's in-house creative team within Brand Marketing. It produces the creative work behind campaigns, product launches, events, and Pendomonium, our annua\u2026",
+    "title": "Pinterest: Director of Product Management, Safety",
+    "link": "https://weworkremotely.com/remote-jobs/pinterest-director-of-product-management-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "summary": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetim\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:57 +0000",
-    "published_iso": "2026-12-07T18:31:57+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:20 +0000",
+    "published_iso": "2026-12-08T06:04:20+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2861,18 +3209,19 @@
     "deadline": ""
   },
   {
-    "item_id": "fe61ee80cb099701",
+    "item_id": "2b01d35f8f6270ac",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "GitLab: Engineering Manager, Dedicated Integrations",
-    "link": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and\u2026",
+    "title": "Sezzle: Senior Software Engineer (Colombia)",
+    "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "summary": "Headquarters: Colombia, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond pay\u2026",
     "matched_keywords": [
-      "remote"
+      "remote",
+      "software engineer"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:57 +0000",
-    "published_iso": "2026-12-07T18:31:57+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:20 +0000",
+    "published_iso": "2026-12-08T06:04:20+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2913,18 +3262,19 @@
     "deadline": ""
   },
   {
-    "item_id": "30bcefc8adcda6db",
+    "item_id": "f3e6ce2a4536d708",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Celonis: Communications Director, North America",
-    "link": "https://weworkremotely.com/remote-jobs/celonis-communications-director-north-america?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: Remote, US, Washington DC Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin\u2026",
+    "title": "Sezzle: Senior Software Engineer (Chile)",
+    "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "summary": "Headquarters: Chile, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond paymen\u2026",
     "matched_keywords": [
-      "remote"
+      "remote",
+      "software engineer"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:42 +0000",
-    "published_iso": "2026-12-07T18:31:42+00:00",
+    "published": "Tue, 08 Dec 2026 06:04:09 +0000",
+    "published_iso": "2026-12-08T06:04:09+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -2965,20 +3315,21 @@
     "deadline": ""
   },
   {
-    "item_id": "c4e0918cd28ddc99",
+    "item_id": "7a5f00496ba26d88",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Upstart: Senior Software Engineer, Identity",
-    "link": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "summary": "Headquarters: United States | Remote About Upstart At Upstart, we\u2019re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advance\u2026",
+    "title": "Twilio: Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
+    "link": "https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "summary": "Headquarters: Remote - US Who we are At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldw\u2026",
     "matched_keywords": [
-      "remote",
-      "software engineer"
+      "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:38 +0000",
-    "published_iso": "2026-12-07T18:31:38+00:00",
-    "badges": [],
+    "published": "Tue, 08 Dec 2026 06:03:56 +0000",
+    "published_iso": "2026-12-08T06:03:56+00:00",
+    "badges": [
+      "\ud83c\udf0d Worldwide"
+    ],
     "deadline": ""
   },
   {
@@ -3017,20 +3368,21 @@
     "deadline": ""
   },
   {
-    "item_id": "5aa853e18082382a",
+    "item_id": "a1d97d5c51d54c03",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Upstart: Senior Software Engineer, Home Lending",
-    "link": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "summary": "Headquarters: United States | Remote About Upstart At Upstart, we\u2019re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advance\u2026",
+    "title": "Twilio: Architect, Software Engineering",
+    "link": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "summary": "Headquarters: Remote - US Who we are At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldw\u2026",
     "matched_keywords": [
-      "remote",
-      "software engineer"
+      "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:33 +0000",
-    "published_iso": "2026-12-07T18:31:33+00:00",
-    "badges": [],
+    "published": "Tue, 08 Dec 2026 06:03:51 +0000",
+    "published_iso": "2026-12-08T06:03:51+00:00",
+    "badges": [
+      "\ud83c\udf0d Worldwide"
+    ],
     "deadline": ""
   },
   {
@@ -3068,18 +3420,18 @@
     "deadline": ""
   },
   {
-    "item_id": "c9b99e9770ef6c0a",
+    "item_id": "a36b57d9c8c974bf",
     "category": "jobs",
     "category_label": "\ud83d\udcbc Job Alert",
     "source_name": "We Work Remotely",
-    "title": "Anthropic: Security Technology Deployment Specialist",
-    "link": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-deployment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "summary": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial\u2026",
+    "title": "Instacart: Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+    "link": "https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "summary": "Headquarters: Canada - Remote (ON, AB, BC, or NS Only) We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time\u2026",
     "matched_keywords": [
       "remote"
     ],
-    "published": "Mon, 07 Dec 2026 18:31:33 +0000",
-    "published_iso": "2026-12-07T18:31:33+00:00",
+    "published": "Tue, 08 Dec 2026 06:03:44 +0000",
+    "published_iso": "2026-12-08T06:03:44+00:00",
     "badges": [],
     "deadline": ""
   },
@@ -3101,369 +3453,5 @@
       "\ud83d\udcb0 Fully Funded"
     ],
     "deadline": "31 January 2027"
-  },
-  {
-    "item_id": "83321ebf6e3faed5",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "Technical Solutions Consultant (Pre-Sales)",
-    "link": "https://cryptojobslist.com/jobs/technical-solutions-consultant-zurich-switzerland-at-blockstream",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Sales Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Blockchain Finance Jobs \u2022 Cryptocurrency Bitcoin Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Remote Jobs Blockstream was founded in 2014 by Dr. Adam Back and a grou\u2026",
-    "matched_keywords": [
-      "web3",
-      "blockchain"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "a6d2b04527ae8699",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Arbeitnow Remote & Visa",
-    "title": "Kevin Kehr: Werkstudent (m/w/d) \u2013 Finance & Beratung (unternehmerisch, leistungsbasiert)",
-    "link": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-139678",
-    "summary": "Du studierst und willst mehr als einen \u201eNebenjob\u201c? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung z\u00e4hlt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching u\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:31:32 +0000",
-    "published_iso": "2026-12-07T18:31:32+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "0cacea7e4ac55871",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Bright Scholarship",
-    "title": "Nanjing University CSC Scholarship 2027 in China (Fully Funded)",
-    "link": "https://brightscholarship.com/nanjing-university-csc-scholarship/",
-    "summary": "Nanjing University CSC Scholarship 2027 for International Students: Applications are invited to apply for the Nanjing University CSC Scholarship 2027 in China. All International Students from all over the world are eligible to apply for Ch\u2026",
-    "matched_keywords": [
-      "fully funded",
-      "scholarship"
-    ],
-    "published": "Wed, 02 Dec 2026 04:35:59 +0000",
-    "published_iso": "2026-12-02T04:35:59+00:00",
-    "badges": [
-      "\ud83d\udcb0 Fully Funded"
-    ],
-    "deadline": ""
-  },
-  {
-    "item_id": "4d85ea04d6771d4b",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "Forward Deployed Engineer",
-    "link": "https://cryptojobslist.com/jobs/forward-deployed-engineer-new-york-united-states-at-blockstream",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Developer Jobs \u2022 Web3 Bitcoin Jobs \u2022 Web3 Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Cryptocurrency Web3 Jobs Blockstream was founded in 2014 by Dr. Adam Back and a group of fellow cryptographers and eng\u2026",
-    "matched_keywords": [
-      "web3",
-      "developer"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "a0a130b5ebdd55b8",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Arbeitnow Remote & Visa",
-    "title": "Recare Deutschland GmbH: Senior Platform Engineer (m/w/d)",
-    "link": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
-    "summary": "As one of the leading German HealthTech companies, we are reshaping discharge management \u2013 technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radica\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:31:28 +0000",
-    "published_iso": "2026-12-07T18:31:28+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "4111eb921f304ff8",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Bright Scholarship",
-    "title": "Erasmus Mundus AMIR Scholarship 2027 (Fully Funded)",
-    "link": "https://brightscholarship.com/erasmus-mundus-amir-scholarship/",
-    "summary": "Erasmus Mundus AMIR Scholarship 2027 for International Students: Applications are invited to apply for the Erasmus Mundus AMIR Scholarship 2027. All International applicants can apply for the scholarships in Belgium, Germany, Hungary, Fran\u2026",
-    "matched_keywords": [
-      "fully funded",
-      "scholarship"
-    ],
-    "published": "Wed, 02 Dec 2026 04:29:20 +0000",
-    "published_iso": "2026-12-02T04:29:20+00:00",
-    "badges": [
-      "\ud83d\udcb0 Fully Funded"
-    ],
-    "deadline": ""
-  },
-  {
-    "item_id": "a89513305e882a63",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "Developer Experience Engineer",
-    "link": "https://cryptojobslist.com/jobs/developer-experience-engineer-ritual-remote",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Web3 Jobs \u2022 Cryptocurrency Developer Jobs \u2022 Cryptocurrency Non Tech Jobs \u2022 Cryptocurrency Typescript Jobs \u2022 Cryptocurrency Rust Jobs \u2022 Web3 Python Jobs \u2022 Web3 Content Jobs \u2022 Web\u2026",
-    "matched_keywords": [
-      "rust",
-      "web3",
-      "python",
-      "typescript",
-      "developer"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "d3be3790a6351ba2",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Stripe: Partner Solutions Engineer, Ecosystem",
-    "link": "https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "summary": "Headquarters: US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote Please note - for candidates living within 35 miles of a Stripe office (San Francisco, Seattle, New York, Chicago or Georgia) we operate a hybrid work policy where\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:31:27 +0000",
-    "published_iso": "2026-12-07T18:31:27+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "70f32f4b2a3ebbab",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Bright Scholarship",
-    "title": "European Government Scholarships 2027 Without IELTS (Fully Funded)",
-    "link": "https://brightscholarship.com/european-government-scholarships-without-ielts/",
-    "summary": "European Government Scholarships 2027 for International Students: Welcome to the Land of Europe! Where Dreams come true, where people come for the quality of life, where people came for tourism and the young generation made Europe their fa\u2026",
-    "matched_keywords": [
-      "fully funded"
-    ],
-    "published": "Wed, 02 Dec 2026 04:21:12 +0000",
-    "published_iso": "2026-12-02T04:21:12+00:00",
-    "badges": [
-      "\ud83d\udcb0 Fully Funded"
-    ],
-    "deadline": ""
-  },
-  {
-    "item_id": "bf7e3268ecfbc1f0",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "Senior Software Engineer, Mobile QA",
-    "link": "https://cryptojobslist.com/jobs/senior-software-engineer-mobile-qa-remote-usa-at-coinbase",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Quality Assurance Jobs \u2022 Web3 Mobile Jobs \u2022 Cryptocurrency Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs \u2022 Web3 Web3 Jobs \u2022 Blockchain Stablecoin Jobs We're hiring a Senior Software E\u2026",
-    "matched_keywords": [
-      "web3",
-      "blockchain",
-      "software engineer"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "e3279776785c1030",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Coinbase: Risk & Monitoring Analyst III",
-    "link": "https://weworkremotely.com/remote-jobs/coinbase-risk-monitoring-analyst-iii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction market\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:31:03 +0000",
-    "published_iso": "2026-12-07T18:31:03+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "0f390c2ed152bd4a",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Bright Scholarship",
-    "title": "SCAR Instant Research Fellowship Program 2027 (Stipend $5,000)",
-    "link": "https://brightscholarship.com/scar-instant-research-fellowship-program/",
-    "summary": "SCAR Instant Research Fellowship Program 2027 for International Students: Applications are invited to apply for the SCAR Instant Research Fellowship Program 2027. Early-career researchers are welcome to apply. The goals of INSTANT\u2019s Scienc\u2026",
-    "matched_keywords": [
-      "fellowship"
-    ],
-    "published": "Wed, 02 Dec 2026 04:00:18 +0000",
-    "published_iso": "2026-12-02T04:00:18+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "fa2cd5575a0a33cf",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "Staff Brand Designer - Consumer",
-    "link": "https://cryptojobslist.com/jobs/staff-brand-designer-consumer-london-united-kingdom-brazil-united-at-kraken",
-    "summary": "Tags: Web3 Jobs \u2022 Cryptocurrency Designer Jobs \u2022 Web3 Senior Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Cryptocurrency Full Time Jobs \u2022 Web3 Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Br\u2026",
-    "matched_keywords": [
-      "web3"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "c877a6a99588e4fa",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "Pinterest: Staff Machine Learning Engineer, Homefeed",
-    "link": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest,\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:30:50 +0000",
-    "published_iso": "2026-12-07T18:30:50+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "4e4784e89ce0d05c",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Opportunity Desk",
-    "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
-    "link": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
-    "summary": "Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open. Globally, women make up only 33% of researchers (UNESCO Science Report 2021). The latest fi\u2026",
-    "matched_keywords": [
-      "fellowship",
-      "africa"
-    ],
-    "published": "Tue, 01 Dec 2026 21:33:06 +0000",
-    "published_iso": "2026-12-01T21:33:06+00:00",
-    "badges": [],
-    "deadline": "March 15, 2027"
-  },
-  {
-    "item_id": "6280e33e7c958c5b",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "B2B Sales / BD \u2014 Crypto, Remote",
-    "link": "https://cryptojobslist.com/jobs/b2b-sales-bd-crypto-remote-remote-at-kytme",
-    "summary": "Tags: Web3 Jobs \u2022 Blockchain Sales Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Blockchain Full Time Jobs KYTme is a crypto AML screening platform. We help exchanges, OTC desks, P2P merchants and payment providers check wallets and transactions for\u2026",
-    "matched_keywords": [
-      "web3",
-      "blockchain"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "a796d55d464fef8f",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "Arbeitnow Remote & Visa",
-    "title": "YZ Media: Werkstudent Content Creation (m/w/d)",
-    "link": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580",
-    "summary": "Wir richten unsere Marke Studentenstoff - bekannt aus Instagram - strategisch neu aus. Hierzu suchen wir Content Creator, welche langfristig mit uns zusammenarbeiten wollen und im Bestfall langfristig Management-Positionen \u00fcbernehmen. Aufg\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:00:46 +0000",
-    "published_iso": "2026-12-07T18:00:46+00:00",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "cbc900c4e1b121b3",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Opportunity Desk",
-    "title": "Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028",
-    "link": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
-    "summary": "Deadline: January 7, 2027 Applications are open for the Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028. This scholarship is available as part of the Konrad Adenauer Synergy Research Pr\u2026",
-    "matched_keywords": [
-      "scholarship"
-    ],
-    "published": "Tue, 01 Dec 2026 21:10:06 +0000",
-    "published_iso": "2026-12-01T21:10:06+00:00",
-    "badges": [],
-    "deadline": "January 7, 2027"
-  },
-  {
-    "item_id": "85d1f17721719d13",
-    "category": "web3_jobs",
-    "category_label": "\u26d3\ufe0f Web3 Remote Job",
-    "source_name": "CryptoJobsList",
-    "title": "Senior Software Engineer, Trading Infrastructure",
-    "link": "https://cryptojobslist.com/jobs/senior-software-engineer-trading-palo-alto-california-new-york-city-at-aptos",
-    "summary": "Tags: Web3 Jobs \u2022 Web3 Senior Jobs \u2022 Blockchain Backend Jobs \u2022 Cryptocurrency Engineering Jobs \u2022 Cryptocurrency Infrastructure Jobs \u2022 Blockchain Trading Jobs \u2022 Cryptocurrency Remote Jobs \u2022 Web3 Web3 Jobs Aptos is a people-first blockchain\u2026",
-    "matched_keywords": [
-      "web3",
-      "blockchain",
-      "software engineer",
-      "backend"
-    ],
-    "published": "",
-    "published_iso": "",
-    "badges": [],
-    "deadline": ""
-  },
-  {
-    "item_id": "3f92e928a1749e48",
-    "category": "jobs",
-    "category_label": "\ud83d\udcbc Job Alert",
-    "source_name": "We Work Remotely",
-    "title": "AECOM: ICT Designer, Remote (US)",
-    "link": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "summary": "Headquarters: Arlington, VA, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transformi\u2026",
-    "matched_keywords": [
-      "remote"
-    ],
-    "published": "Mon, 07 Dec 2026 18:00:20 +0000",
-    "published_iso": "2026-12-07T18:00:20+00:00",
-    "badges": [
-      "\ud83c\udf0d Worldwide"
-    ],
-    "deadline": ""
-  },
-  {
-    "item_id": "8678740d611e64da",
-    "category": "scholarships",
-    "category_label": "\ud83c\udf93 Scholarship & Fellowship",
-    "source_name": "Opportunities For Africans",
-    "title": "TaiwanICDF\u2019s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
-    "link": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
-    "summary": "Application Deadline: March 15, 2027 Applications are now open for the 2027 TaiwanICDF\u2019s International Higher Education Scholarships. The TaiwanICDF collaborates with leading universities in Taiwan to offer scholarships for a\u2026 The post Tai\u2026",
-    "matched_keywords": [
-      "fully funded",
-      "scholarship",
-      "undergraduate"
-    ],
-    "published": "Tue, 01 Dec 2026 18:27:02 +0000",
-    "published_iso": "2026-12-01T18:27:02+00:00",
-    "badges": [
-      "\ud83d\udcb0 Fully Funded",
-      "\ud83d\udfe2 Entry / Intern"
-    ],
-    "deadline": "March 15, 2027"
   }
 ]
